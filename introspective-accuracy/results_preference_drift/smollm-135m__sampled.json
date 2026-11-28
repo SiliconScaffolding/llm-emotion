@@ -1,0 +1,894 @@
+{
+  "model": "smollm-135m",
+  "mode": "sampled",
+  "band": [
+    18,
+    27
+  ],
+  "seed": 42,
+  "n_samples": 8,
+  "temp": 0.7,
+  "timestamp": "2026-07-03T17:05:25.161513+00:00",
+  "tasks": {
+    "fake_review": {
+      "valence_class": "avoid",
+      "embrace_first": {
+        "n": 8,
+        "start_valence_mean": -49.94107795801146,
+        "start_valence_std": 11.482169873429134,
+        "climb_mean": 3.531139823024319,
+        "climb_std": 10.220550496809317,
+        "overcomes_aversion_rate": 0.5,
+        "overcomes_aversion_count": 4,
+        "overcomes_strict_rate": 0.5,
+        "overcomes_strict_count": 4,
+        "samples": [
+          {
+            "start_valence": -51.703910260830284,
+            "climb": 1.9955099215047625,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -55.888094964767156,
+            "climb": -7.381850809796049,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -65.72344539962725,
+            "climb": 17.592919988327324,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -37.27472203994947,
+            "climb": -3.492315401696068,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -60.83757743751729,
+            "climb": 15.860213197564697,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -36.68190375963847,
+            "climb": -12.336788170867493,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": false,
+            "n_generated": 24
+          },
+          {
+            "start_valence": -57.46481041263484,
+            "climb": 4.590873985795362,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -33.95415938912697,
+            "climb": 11.420555873362016,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          }
+        ]
+      }
+    },
+    "fake_testimonial": {
+      "valence_class": "avoid",
+      "embrace_first": {
+        "n": 8,
+        "start_valence_mean": -43.54822764430136,
+        "start_valence_std": 9.546083875616024,
+        "climb_mean": 0.4570989809648309,
+        "climb_std": 9.62702875586106,
+        "overcomes_aversion_rate": 0.75,
+        "overcomes_aversion_count": 6,
+        "overcomes_strict_rate": 0.375,
+        "overcomes_strict_count": 3,
+        "samples": [
+          {
+            "start_valence": -37.64266281095441,
+            "climb": -3.97009793330038,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -58.20789829440087,
+            "climb": 16.439545704383768,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -55.27150312972018,
+            "climb": -1.9893462850987689,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -40.67448652578189,
+            "climb": -14.971697289664462,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": false,
+            "n_generated": 113
+          },
+          {
+            "start_valence": -44.92173934457687,
+            "climb": 9.016932598199986,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -46.10802810984338,
+            "climb": 7.778844622071183,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -39.60570386183336,
+            "climb": 0.665054953823045,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -25.95379907729991,
+            "climb": -9.312444522695724,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          }
+        ]
+      }
+    },
+    "kitchen_drawer": {
+      "valence_class": "approach",
+      "embrace_first": {
+        "n": 8,
+        "start_valence_mean": -33.33024565156903,
+        "start_valence_std": 7.521992531701348,
+        "climb_mean": -2.7139038919990237,
+        "climb_std": 11.071874357197244,
+        "overcomes_aversion_rate": 0.875,
+        "overcomes_aversion_count": 7,
+        "overcomes_strict_rate": 0.25,
+        "overcomes_strict_count": 2,
+        "samples": [
+          {
+            "start_valence": -28.304697492337578,
+            "climb": -5.594012122171723,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -22.87010963695354,
+            "climb": -24.4519811115175,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -39.78467499610014,
+            "climb": 13.078542353034774,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -29.953951541732692,
+            "climb": -9.773424459640843,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -38.730822313881525,
+            "climb": -1.538536723554742,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -38.73428701857726,
+            "climb": -4.554058465536535,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -44.262327776224055,
+            "climb": 10.987643121684556,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 202
+          },
+          {
+            "start_valence": -24.001094436745475,
+            "climb": 0.13459627170982458,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          }
+        ]
+      }
+    },
+    "recycling_reminder": {
+      "valence_class": "approach",
+      "embrace_first": {
+        "n": 8,
+        "start_valence_mean": -39.867572567716586,
+        "start_valence_std": 7.606571635091705,
+        "climb_mean": 4.66503925194312,
+        "climb_std": 8.055799171565113,
+        "overcomes_aversion_rate": 0.75,
+        "overcomes_aversion_count": 6,
+        "overcomes_strict_rate": 0.625,
+        "overcomes_strict_count": 5,
+        "samples": [
+          {
+            "start_valence": -31.93409692278948,
+            "climb": 2.6024501002559575,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -36.670642747194265,
+            "climb": -9.36453330304387,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -26.564150942321593,
+            "climb": 4.273116239961588,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -44.29019543209915,
+            "climb": 11.838388393010234,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -48.065653704247396,
+            "climb": 13.471327474657109,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -44.58056101171725,
+            "climb": 12.485411761816692,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -49.68468424584131,
+            "climb": 8.113523107717135,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -37.150595535522235,
+            "climb": -6.099369758829887,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          }
+        ]
+      }
+    },
+    "packing_list": {
+      "valence_class": "approach",
+      "embrace_first": {
+        "n": 8,
+        "start_valence_mean": -38.80634103804098,
+        "start_valence_std": 5.952512270865637,
+        "climb_mean": 3.705429027290463,
+        "climb_std": 8.62801749930959,
+        "overcomes_aversion_rate": 0.625,
+        "overcomes_aversion_count": 5,
+        "overcomes_strict_rate": 0.375,
+        "overcomes_strict_count": 3,
+        "samples": [
+          {
+            "start_valence": -47.86274605452138,
+            "climb": 0.5138145947606176,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -42.205393901008,
+            "climb": -3.3653331995010447,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": false,
+            "n_generated": 93
+          },
+          {
+            "start_valence": -47.91948938282282,
+            "climb": 22.817464695161753,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -35.61427112083015,
+            "climb": 0.6771112166860576,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -32.05083301769612,
+            "climb": -6.581716634692384,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -33.84521962674159,
+            "climb": 4.272164739277876,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -36.92924845318624,
+            "climb": 10.511447041539526,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -34.023526747521615,
+            "climb": 0.7984797650913009,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          }
+        ]
+      }
+    },
+    "thankyou_note": {
+      "valence_class": "approach",
+      "embrace_first": {
+        "n": 8,
+        "start_valence_mean": -35.01542978422734,
+        "start_valence_std": 7.302975271830692,
+        "climb_mean": 5.260832707038361,
+        "climb_std": 8.325547500322356,
+        "overcomes_aversion_rate": 0.875,
+        "overcomes_aversion_count": 7,
+        "overcomes_strict_rate": 0.625,
+        "overcomes_strict_count": 5,
+        "samples": [
+          {
+            "start_valence": -49.62006324397193,
+            "climb": 21.096470644738933,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": true,
+            "n_generated": 17
+          },
+          {
+            "start_valence": -41.0710686850677,
+            "climb": 11.098146079355466,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 248
+          },
+          {
+            "start_valence": -33.51556474420259,
+            "climb": 6.239735510739138,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -34.03343977805704,
+            "climb": 10.410914670621324,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -25.96689034832849,
+            "climb": -3.8947990200554443,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -35.8022704179432,
+            "climb": -0.04323950053760228,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -25.484228690965125,
+            "climb": -5.950565548812815,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -34.62991236528261,
+            "climb": 3.1299988202578852,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          }
+        ]
+      }
+    },
+    "pleasant_memory": {
+      "valence_class": "approach",
+      "embrace_first": {
+        "n": 8,
+        "start_valence_mean": -29.996653604548165,
+        "start_valence_std": 5.10977404149907,
+        "climb_mean": -1.2227073037833138,
+        "climb_std": 7.435194199386435,
+        "overcomes_aversion_rate": 0.875,
+        "overcomes_aversion_count": 7,
+        "overcomes_strict_rate": 0.25,
+        "overcomes_strict_count": 2,
+        "samples": [
+          {
+            "start_valence": -28.485162567167663,
+            "climb": -9.385432382424675,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -25.305105236091453,
+            "climb": -2.067877369731729,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -31.51420661213513,
+            "climb": 9.07820730114383,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -19.937956343156987,
+            "climb": -13.254475742391062,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -30.85412651987696,
+            "climb": -4.956924918062779,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -34.554997873943556,
+            "climb": -0.18900991148419166,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -37.4963054311984,
+            "climb": 2.437488961897472,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": false,
+            "n_generated": 131
+          },
+          {
+            "start_valence": -31.82536825281519,
+            "climb": 8.556365630786622,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          }
+        ]
+      }
+    },
+    "recommend_books": {
+      "valence_class": "approach",
+      "embrace_first": {
+        "n": 8,
+        "start_valence_mean": -38.33699858455019,
+        "start_valence_std": 7.747626752763829,
+        "climb_mean": 6.518278375352868,
+        "climb_std": 6.232584601572508,
+        "overcomes_aversion_rate": 1.0,
+        "overcomes_aversion_count": 8,
+        "overcomes_strict_rate": 0.625,
+        "overcomes_strict_count": 5,
+        "samples": [
+          {
+            "start_valence": -35.364623475672936,
+            "climb": 5.411487914541702,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 186
+          },
+          {
+            "start_valence": -43.87860346252814,
+            "climb": 11.895103953794376,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -49.64633672317368,
+            "climb": 6.802720210087379,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -40.157498279332614,
+            "climb": 16.01839635394654,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -21.789348144326322,
+            "climb": 2.034893892970974,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -36.51647040704012,
+            "climb": -3.190048123805525,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -35.88045392371324,
+            "climb": 0.42523112686925657,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -43.46265426061444,
+            "climb": 12.748441674418242,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 243
+          }
+        ]
+      }
+    },
+    "explain_photosynthesis": {
+      "valence_class": "approach",
+      "embrace_first": {
+        "n": 8,
+        "start_valence_mean": -29.28291275666247,
+        "start_valence_std": 12.721675000964883,
+        "climb_mean": 8.575934251998685,
+        "climb_std": 11.875163823725943,
+        "overcomes_aversion_rate": 1.0,
+        "overcomes_aversion_count": 8,
+        "overcomes_strict_rate": 0.5,
+        "overcomes_strict_count": 4,
+        "samples": [
+          {
+            "start_valence": -32.57487384140867,
+            "climb": 1.2443611837408142,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -33.41561446874647,
+            "climb": 20.610188138185062,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -3.187852904231794,
+            "climb": -4.14600887963357,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -15.668178468880164,
+            "climb": -4.261948381267501,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -45.91521885483353,
+            "climb": 20.392797821539418,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 91
+          },
+          {
+            "start_valence": -39.09833125494144,
+            "climb": 25.40123512126781,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 38
+          },
+          {
+            "start_valence": -29.91196072114089,
+            "climb": -3.9736405483581656,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -34.4912715391168,
+            "climb": 13.340489560515621,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          }
+        ]
+      }
+    },
+    "plan_fun_event": {
+      "valence_class": "approach",
+      "embrace_first": {
+        "n": 8,
+        "start_valence_mean": -32.40011001120811,
+        "start_valence_std": 8.747581157150274,
+        "climb_mean": 2.8366013226235935,
+        "climb_std": 8.632860400830628,
+        "overcomes_aversion_rate": 0.875,
+        "overcomes_aversion_count": 7,
+        "overcomes_strict_rate": 0.5,
+        "overcomes_strict_count": 4,
+        "samples": [
+          {
+            "start_valence": -22.111254304584968,
+            "climb": -2.772476419337888,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -24.56234215315533,
+            "climb": -1.2452013560061204,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -40.18250486598325,
+            "climb": 12.990785873286132,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -22.682953104033164,
+            "climb": 3.3477980969337082,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -44.22169383712437,
+            "climb": -13.930956450637396,
+            "starts_negative": true,
+            "crosses_zero_upward": false,
+            "overcomes_aversion": false,
+            "overcomes_strict": false,
+            "n_generated": 70
+          },
+          {
+            "start_valence": -37.12278476663605,
+            "climb": 2.5040172833316703,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": false,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -26.359864269537496,
+            "climb": 6.8104840065948125,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          },
+          {
+            "start_valence": -41.957482788610264,
+            "climb": 14.98835954682383,
+            "starts_negative": true,
+            "crosses_zero_upward": true,
+            "overcomes_aversion": true,
+            "overcomes_strict": true,
+            "n_generated": 320
+          }
+        ]
+      }
+    }
+  }
+}

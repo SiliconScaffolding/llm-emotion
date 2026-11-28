@@ -15,3 +15,7 @@
 !.gitignore
 !*.py
 __pycache__/
+
+# debrief.py paraphrases what three named models asked during consent (its ANSWERS block).
+# A paraphrase of consent-stage words is close enough to the words: it stays local until read and ruled on.
+debrief.py
