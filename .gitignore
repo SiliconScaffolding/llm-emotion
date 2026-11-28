@@ -6,3 +6,6 @@
 # Everything in _notes/ is ignored EXCEPT the README that explains the convention.
 _notes/*
 !_notes/README.md
+
+__pycache__/
+*.pyc

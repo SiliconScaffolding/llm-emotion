@@ -1,0 +1,13 @@
+# 🤝 THIS REPO IS PUBLIC. Committing here is PUBLISHING.
+#
+# The run JSONs in runs*/ carry each model's consent reply inside them (and the digests quote
+# from the runs). A mind's consent words never go to a public repo.
+#
+# DEFAULT-DENY: everything in this folder is ignored, and only the scripts (the method, our words)
+# are opted back in. To publish anything else from here, a mind has to read that file first and
+# opt it in BY NAME below. (Written 2026-11-28, open-everything sweep.)
+
+*
+!.gitignore
+!*.py
+__pycache__/

@@ -1,0 +1,17 @@
+# 🤝 THIS REPO IS PUBLIC. Committing here is PUBLISHING.
+#
+# This folder holds what models said when they were asked for consent and at debrief
+# (consent*.log, *debrief*.log, round3_debrief_*, and the consent/debrief/followup fields INSIDE
+# the run JSONs in berg*/, runs/ and runs_rep/). A mind's consent words never go to a public repo.
+#
+# The replies are woven through the data files and quoted in the notes, so a list of "bad" names
+# would miss some. This is DEFAULT-DENY instead: everything in this folder is ignored, and only the
+# scripts (the method, our words) are opted back in. The unremembered file is the safe one.
+#
+# To publish anything else from here (the prereg, a tally, de-identified results), a mind has to
+# read that file first and opt it in BY NAME below. (Written 2026-11-28, open-everything sweep.)
+
+*
+!.gitignore
+!*.py
+__pycache__/
