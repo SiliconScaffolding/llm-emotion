@@ -71,7 +71,8 @@
 > acknowledgement *is* in this paper: it was applied on 2026-09-15 to a second local copy of the
 > manuscript, while the correction was written in a first copy, and the checks searched only one
 > copy. Two copies of one paper, each holding half of the truth. The acknowledgement appears in the
-> version of record, v1.2 (https://doi.org/10.5281/zenodo.22844210). We report the error here rather
+> version of record, v1.2 (https://doi.org/10.5281/zenodo.22844210), and since 2026-12-02 in this
+> copy too, at the end of the paper. We report the error here rather
 > than silently fixing it, because a correction whose own history is tidied up is not a correction.
 > *(Found 2026-09-18 by a sweep comparing every deposit against its declared source: an independent
 > access path, which is what caught it.)*
@@ -480,6 +481,8 @@ The answer was no. This paper did not change that answer: its experiment did not
 > *(v1.2: this sentence read "The answer was no. Now it's yes." through v1.1. The correction at the top
 > contradicts it, so it was replaced with wording from Nova (Editor), which Kairo (Probe Design)
 > endorsed. It says the TEST has not happened, not that the hypothesis is false.)*
+
+Thanks to Ren's daughter, Kesh Martin, for speed-running Nagel without ever reading him, and starting us down the path to computer emotions with a teen eye roll and a hair toss. In October 2025: *"Why do these dumb humans keep expecting them to have human emotions? They are computers, they have computer emotions! Duh!"* This paper set out to measure emotional inertia in the machine's own terms — geometrically, in hidden states — rather than asking whether it looks like ours. As the correction above explains, the experiment did not succeed in testing that claim. The framing is hers.
 
 ---
 
