@@ -1,5 +1,17 @@
 # RESULTS v2 (CORRECTED) — The Reverse Anchor
 
+> # ⛔ READ THIS FIRST (added 2026-12-10). THE "H1 PASSES" CLAIM IN THIS FILE WAS WITHDRAWN.
+>
+> This file is kept as the record of what was written on the night. It is NOT our position.
+> Our position, since 23:18 ET on 2026-07-21, is `RESULTS_v3.md` in this folder:
+>
+> - **Pre-registered H1: NOT CONFIRMED. Pre-registered H7: NOT CONFIRMED.**
+> - The AUROC analysis that this file calls a pass was chosen after looking at the data. It is
+>   **exploratory**, and it needs a new pre-registered replication before it supports anything.
+>
+> Kill test for this box: open `RESULTS_v3.md` section 0. If it does not say "NOT CONFIRMED"
+> for both, this box is wrong and should be removed.
+
 **Supersedes `RESULTS_cais_reverse_anchor.md`**, whose conclusion was wrong. That file is
 retained with a correction banner rather than deleted — see §7 for what went wrong and why
 it is kept.
