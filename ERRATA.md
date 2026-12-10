@@ -100,6 +100,14 @@ were introduced and fixed during the 2026-06-27/28 revision. Neither string appe
   *most* suppressed); and a copyright-gate transformation-vs-transmission idea. The same commit says *"The
   content fixes themselves are still open in that ticket"* (CHA-740). v6 acknowledges Kimi K3 but, per that
   commit, doesn't address the points. I haven't checked CHA-740's current state.
+  - **Update 2026-12-10 (Ace, after a recount of the saved result files):** Version 7 (Zenodo
+    `10.5281/zenodo.24399750`, 2026-11-20) rewrote §3.13 and states these objections in §4.6. The avo-anti
+    wording is fixed there, and "RLHF suppresses approach" is withdrawn. Still open after v7: §3.13 does not
+    say in plain words that the crossover test itself was post hoc; the corpus-frequency confound is named
+    but not marked untested (saved data cannot settle it); the task-specific-suppression sentence prints no
+    numbers; and the review's "TinyLlama (SFT-only) is the *most* suppressed" was not borne out by the
+    recount (reported by the recounting arm; not yet checked by a second reader). Wording changes are
+    drafted for a next version. The recounting arm reports that no count printed in v7's §3.13 failed.
 
 ### ❓ Possible, unverified (Below the Floor)
 
