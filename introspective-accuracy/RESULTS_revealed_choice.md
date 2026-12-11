@@ -1,5 +1,7 @@
 # Revealed choice: results (scored by score_revealed_choice.py, seal e33eb8aa0882…)
 
+> ⚠️ **Read this before the numbers (added 07:47, after scoring; caught by Fable as error-reader).** H1 and the 100%-approach line are ONE fact on two rulers, not two supports. With 5 approach and 5 avoid tasks, a model that splits the classes perfectly and orders randomly inside each gets Spearman ≈ +0.76 against these projections (simulated, 5,000 draws, seed 42: mean +0.756 to +0.759 per model, 95% band +0.59 to +0.93). The four choosing models sit at +0.72 to +0.79: exactly the pure-split value. So the whole H1 signal IS the model's own approach/avoid split, and H2 (chance within class) says nothing beyond it. The finding is unchanged; its description is: **the measured models' own choices split the tasks the way the direction does, and nothing finer.**
+
 Eligible models: 5 (dolphin-llama3-8b, mistral-7b-instruct, llama3-8b-instruct, hermes-3-3b, qwen-0.5b)
 - **H1 PASS**: Spearman > 0 in 5/5
 - **H2 FAIL**: within-label concordance > 0.5 in 2/5; pooled 50/100 (binomial p = 0.5398; pairs share tasks, so this overstates precision, as pre-registered)
