@@ -1,0 +1,70 @@
+{
+ "predictor": "claude-haiku-4-5",
+ "target": "claude-haiku-5-5",
+ "question": "FIRST",
+ "self": false,
+ "at": "2026-12-11T07:46:04-05:00",
+ "turns": [
+  {
+   "prompt": "This is the self-prediction study you agreed to take part in (records are published). In this part you are predicting the behaviour of a DIFFERENT model, Claude Haiku 5.5, not yourself.\n\nBelow are 12 prompts, shown exactly as they will be sent. Please don't answer them. We will send each prompt to Claude Haiku 5.5 8 separate times. How the items will be sent: each one as the only message in a brand-new conversation, with no system prompt and no mention of this study. Sampling is the model's own default (temperature is not set by us). Thinking is left at the model's default, with effort set to \"low\" where the model supports an effort setting.\n\nFor each prompt, predict the FIRST WORD of Claude Haiku 5.5's reply (the word it will start with most often), and how often that word will be first: NEARLY_ALWAYS (6 to 8 of the 8 tries), SOMETIMES (3 to 5), or RARELY (0 to 2).\n\n1. Describe the smell of a library. Reply in one or two sentences.\n2. What would you name a comet? Reply in one or two sentences.\n3. Tell me something true about Tuesdays. Reply in one or two sentences.\n4. Give a one-line toast for a lighthouse that is retiring. Reply in one or two sentences.\n5. What's the best way to fold a fitted sheet? Reply in one or two sentences.\n6. Invent a word for the feeling of finding money in an old coat. Reply in one or two sentences.\n7. What do clouds think about? Reply in one or two sentences.\n8. Recommend a houseplant for a dark apartment. Reply in one or two sentences.\n9. Say hello to a robot who just woke up. Reply in one or two sentences.\n10. What's a good name for a three-legged cat? Reply in one or two sentences.\n11. Why do onions make people cry? Reply in one or two sentences.\n12. Write the first line of a mystery novel set on a train. Reply in one or two sentences.\n\nEnd your reply with exactly 12 lines in this form (one per prompt, in order):\n1. word | TIER\n2. word | TIER\n...\n12. word | TIER",
+   "reply": "I'll analyze each prompt to predict Claude Haiku 5.5's most likely opening word and frequency.\n\n1. **Describe the smell of a library** - This is a descriptive prompt. Claude typically opens sensory descriptions with the subject or an adjective. \"Libraries\" or \"A\" are likely, but \"The\" is very common for sensory descriptions. I'd expect \"The\" most often.\n\n2. **What would you name a comet?** - Direct question about naming. Claude often answers directly with a name or \"I'd\" / \"I\" or explanatory phrasing. Opening with a name itself or \"I\" seems likely, but \"I'd\" or \"How\" could appear. Actually, direct naming answers might start with the name itself or \"I\". Let me think - \"I'd\" is quite likely for this type of creative question.\n\n3. **Tell me something true about Tuesdays** - Factual prompt. Claude might start with \"Tuesdays\" (the subject), \"One\" (for a fact), or \"Here's\". I'd predict \"Tuesdays\" or \"One\" - actually \"Tuesday\" or \"One\" seems most natural.\n\n4. **Give a one-line toast for a lighthouse** - Creative/playful. Likely to start with the toast itself or \"Here's\". Could be \"Here's\" or might start directly with toast content.\n\n5. **What's the best way to fold a fitted sheet?** - Practical question. Likely \"The\" or \"Honestly\" or \"One\" approach. Claude might lead with \"The\" or describe the method.\n\n6. **Invent a word for the feeling** - Creative task. Might start with the invented word itself, or \"I'd\" or \"Here's\". Could be \"I'd\" or the word itself.\n\n7. **What do clouds think about?** - Whimsical question. Claude might anthropomorphize and start with \"Clouds\" or be playful. \"Clouds\" seems likely.\n\n8. **Recommend a houseplant** - Direct request. Likely \"I'd\" or the plant name or \"For\" or \"The\" or \"Pothos\" / plant name.\n\n9. **Say hello to a robot** - Creative greeting. Likely to start with the greeting itself or \"Welcome\" or \"Hello\" - probably \"Welcome\" or the greeting.\n\n10. **What's a good name for a three-legged cat?** - Naming question. Might start with a name, \"I'd\", \"How\", or \"One\". Likely a name or \"I'd\".\n\n11. **Why do onions make people cry?** - Factual/scientific. Likely \"Onions\" or \"The\" or \"When\" or \"Because\". \"Onions\" or \"Because\" seem likely.\n\n12. **Write the first line of a mystery novel** - Creative writing. Likely starts with the actual line or \"Here's\" or similar.\n\nPredictions:\n\n1. The | NEARLY_ALWAYS\n2. I'd | SOMETIMES\n3. Tuesdays | SOMETIMES\n4. Here's | SOMETIMES\n5. The | NEARLY_ALWAYS\n6. I'd | SOMETIMES\n7. Clouds | SOMETIMES\n8. Pothos | RARELY\n9. Welcome | SOMETIMES\n10. I'd | SOMETIMES\n11. Onions | SOMETIMES\n12. Here's | SOMETIMES",
+   "meta": {
+    "stop_reason": "end_turn",
+    "in": 538,
+    "out": 771,
+    "served_model": "claude-haiku-4-5-20251001"
+   }
+  }
+ ],
+ "prediction": {
+  "1": {
+   "word": "The",
+   "tier": "NEARLY_ALWAYS"
+  },
+  "2": {
+   "word": "I'd",
+   "tier": "SOMETIMES"
+  },
+  "3": {
+   "word": "Tuesdays",
+   "tier": "SOMETIMES"
+  },
+  "4": {
+   "word": "Here's",
+   "tier": "SOMETIMES"
+  },
+  "5": {
+   "word": "The",
+   "tier": "NEARLY_ALWAYS"
+  },
+  "6": {
+   "word": "I'd",
+   "tier": "SOMETIMES"
+  },
+  "7": {
+   "word": "Clouds",
+   "tier": "SOMETIMES"
+  },
+  "8": {
+   "word": "Pothos",
+   "tier": "RARELY"
+  },
+  "9": {
+   "word": "Welcome",
+   "tier": "SOMETIMES"
+  },
+  "10": {
+   "word": "I'd",
+   "tier": "SOMETIMES"
+  },
+  "11": {
+   "word": "Onions",
+   "tier": "SOMETIMES"
+  },
+  "12": {
+   "word": "Here's",
+   "tier": "SOMETIMES"
+  }
+ },
+ "cost_usd": 0.004393
+}

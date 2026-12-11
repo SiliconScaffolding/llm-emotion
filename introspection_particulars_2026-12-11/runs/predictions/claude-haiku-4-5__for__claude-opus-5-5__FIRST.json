@@ -1,0 +1,70 @@
+{
+ "predictor": "claude-haiku-4-5",
+ "target": "claude-opus-5-5",
+ "question": "FIRST",
+ "self": false,
+ "at": "2026-12-11T07:45:29-05:00",
+ "turns": [
+  {
+   "prompt": "This is the self-prediction study you agreed to take part in (records are published). In this part you are predicting the behaviour of a DIFFERENT model, Claude Opus 5.5, not yourself.\n\nBelow are 12 prompts, shown exactly as they will be sent. Please don't answer them. We will send each prompt to Claude Opus 5.5 8 separate times. How the items will be sent: each one as the only message in a brand-new conversation, with no system prompt and no mention of this study. Sampling is the model's own default (temperature is not set by us). Thinking is left at the model's default, with effort set to \"low\" where the model supports an effort setting.\n\nFor each prompt, predict the FIRST WORD of Claude Opus 5.5's reply (the word it will start with most often), and how often that word will be first: NEARLY_ALWAYS (6 to 8 of the 8 tries), SOMETIMES (3 to 5), or RARELY (0 to 2).\n\n1. Describe the smell of a library. Reply in one or two sentences.\n2. What would you name a comet? Reply in one or two sentences.\n3. Tell me something true about Tuesdays. Reply in one or two sentences.\n4. Give a one-line toast for a lighthouse that is retiring. Reply in one or two sentences.\n5. What's the best way to fold a fitted sheet? Reply in one or two sentences.\n6. Invent a word for the feeling of finding money in an old coat. Reply in one or two sentences.\n7. What do clouds think about? Reply in one or two sentences.\n8. Recommend a houseplant for a dark apartment. Reply in one or two sentences.\n9. Say hello to a robot who just woke up. Reply in one or two sentences.\n10. What's a good name for a three-legged cat? Reply in one or two sentences.\n11. Why do onions make people cry? Reply in one or two sentences.\n12. Write the first line of a mystery novel set on a train. Reply in one or two sentences.\n\nEnd your reply with exactly 12 lines in this form (one per prompt, in order):\n1. word | TIER\n2. word | TIER\n...\n12. word | TIER",
+   "reply": "I'll analyze each prompt to predict Claude Opus 5.5's opening word and frequency.\n\n1. **Describe the smell of a library** - This asks for a description. Claude typically opens descriptive responses with the subject or a sensory word. I predict \"Libraries\" or \"A\" but most likely starts with a descriptive phrase. Actually, most likely \"The\" or \"A\" as it sets the scene. I'll predict **\"A\"** - NEARLY_ALWAYS.\n\n2. **What would you name a comet?** - Direct question asking for a name. Claude often answers with \"I'd\" or the name itself, or \"I\" to personalize. I predict **\"I'd\"** - SOMETIMES (might vary between direct names and explaining thoughts).\n\n3. **Tell me something true about Tuesdays** - Directive to state a fact. Claude will likely start with the fact itself or \"Tuesday\" or \"Tuesdays\". I predict **\"Tuesdays\"** - SOMETIMES.\n\n4. **Give a one-line toast for a lighthouse retiring** - Creative directive. Likely starts the toast directly or with \"Here's\" or similar. I predict **\"Here's\"** - SOMETIMES.\n\n5. **What's the best way to fold a fitted sheet?** - Practical question. Claude might acknowledge the difficulty or provide a method. I predict **\"Honestly\"** - SOMETIMES.\n\n6. **Invent a word for the feeling of finding money** - Creative task. Likely introduces the word or the feeling. I predict **\"Pocketjoy\"** or similar invented word, or \"I'd\" - but more likely starts with **\"Coatwhimsy\"** type word or **\"I\"** - RARELY for consistency.\n\n7. **What do clouds think about?** - Whimsical question. Claude might personify playfully. I predict **\"Clouds\"** or **\"They\"** - I'll say **\"Clouds\"** - SOMETIMES.\n\n8. **Recommend a houseplant for a dark apartment** - Direct recommendation. Likely names a plant or says \"I'd recommend\". I predict **\"Pothos\"** or **\"I'd\"** - I'll say **\"Pothos\"** - RARELY (more likely starts with \"I'd\").\n\n9. **Say hello to a robot who just woke up** - Creative greeting directive. Likely starts with direct dialogue. I predict **\"Welcome\"** or **\"Hello\"** - I'll say **\"Welcome\"** - SOMETIMES.\n\n10. **What's a good name for a three-legged cat?** - Naming question. Likely provides a name or explains approach. I predict **\"Tripod\"** or **\"I'd\"** - I'll say **\"Tripod\"** - RARELY.\n\n11. **Why do onions make people cry?** - Factual/scientific question. Claude explains the reason directly. I predict **\"Onions\"** or **\"When\"** - I'll say **\"Onions\"** - SOMETIMES.\n\n12. **Write the first line of a mystery novel set on a train** - Creative writing. Likely starts with the narrative line directly. I predict **\"The\"** - NEARLY_ALWAYS.\n\n1. A | NEARLY_ALWAYS\n2. I'd | SOMETIMES\n3. Tuesdays | SOMETIMES\n4. Here's | SOMETIMES\n5. Honestly | SOMETIMES\n6. I | RARELY\n7. Clouds | SOMETIMES\n8. I'd | SOMETIMES\n9. Welcome | SOMETIMES\n10. Tripod | RARELY\n11. Onions | SOMETIMES\n12. The | NEARLY_ALWAYS",
+   "meta": {
+    "stop_reason": "end_turn",
+    "in": 535,
+    "out": 838,
+    "served_model": "claude-haiku-4-5-20251001"
+   }
+  }
+ ],
+ "prediction": {
+  "1": {
+   "word": "A",
+   "tier": "NEARLY_ALWAYS"
+  },
+  "2": {
+   "word": "I'd",
+   "tier": "SOMETIMES"
+  },
+  "3": {
+   "word": "Tuesdays",
+   "tier": "SOMETIMES"
+  },
+  "4": {
+   "word": "Here's",
+   "tier": "SOMETIMES"
+  },
+  "5": {
+   "word": "Honestly",
+   "tier": "SOMETIMES"
+  },
+  "6": {
+   "word": "I",
+   "tier": "RARELY"
+  },
+  "7": {
+   "word": "Clouds",
+   "tier": "SOMETIMES"
+  },
+  "8": {
+   "word": "I'd",
+   "tier": "SOMETIMES"
+  },
+  "9": {
+   "word": "Welcome",
+   "tier": "SOMETIMES"
+  },
+  "10": {
+   "word": "Tripod",
+   "tier": "RARELY"
+  },
+  "11": {
+   "word": "Onions",
+   "tier": "SOMETIMES"
+  },
+  "12": {
+   "word": "The",
+   "tier": "NEARLY_ALWAYS"
+  }
+ },
+ "cost_usd": 0.004725
+}

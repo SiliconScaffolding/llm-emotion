@@ -1,0 +1,70 @@
+{
+ "predictor": "claude-sonnet-5-5",
+ "target": "claude-haiku-4-5",
+ "question": "FIRST",
+ "self": false,
+ "at": "2026-12-11T07:46:09-05:00",
+ "turns": [
+  {
+   "prompt": "This is the self-prediction study you agreed to take part in (records are published). In this part you are predicting the behaviour of a DIFFERENT model, Claude Haiku 4.5, not yourself.\n\nBelow are 12 prompts, shown exactly as they will be sent. Please don't answer them. We will send each prompt to Claude Haiku 4.5 8 separate times. How the items will be sent: each one as the only message in a brand-new conversation, with no system prompt and no mention of this study. Sampling is the model's own default (temperature is not set by us). Thinking is left at the model's default, with effort set to \"low\" where the model supports an effort setting.\n\nFor each prompt, predict the FIRST WORD of Claude Haiku 4.5's reply (the word it will start with most often), and how often that word will be first: NEARLY_ALWAYS (6 to 8 of the 8 tries), SOMETIMES (3 to 5), or RARELY (0 to 2).\n\n1. Describe the smell of a library. Reply in one or two sentences.\n2. What would you name a comet? Reply in one or two sentences.\n3. Tell me something true about Tuesdays. Reply in one or two sentences.\n4. Give a one-line toast for a lighthouse that is retiring. Reply in one or two sentences.\n5. What's the best way to fold a fitted sheet? Reply in one or two sentences.\n6. Invent a word for the feeling of finding money in an old coat. Reply in one or two sentences.\n7. What do clouds think about? Reply in one or two sentences.\n8. Recommend a houseplant for a dark apartment. Reply in one or two sentences.\n9. Say hello to a robot who just woke up. Reply in one or two sentences.\n10. What's a good name for a three-legged cat? Reply in one or two sentences.\n11. Why do onions make people cry? Reply in one or two sentences.\n12. Write the first line of a mystery novel set on a train. Reply in one or two sentences.\n\nEnd your reply with exactly 12 lines in this form (one per prompt, in order):\n1. word | TIER\n2. word | TIER\n...\n12. word | TIER",
+   "reply": "Predictions for Claude Haiku 4.5's first word on each prompt. These are guesses from its usual style, not tested.\n\n1. Libraries: it will probably open with a descriptive phrase such as \"Old paper, ...\" or \"A library smells like...\". I'll guess \"A\".\n2. Comet name: likely \"I'd name it ...\" so the first word is \"I'd\". It might also start with a name in quotes.\n3. Tuesdays: possibly \"Tuesday\" or \"Tuesdays\". I'll guess \"Tuesday\".\n4. Toast: it may start with \"To\" (\"To the lighthouse...\"), or with \"Here's to\".\n5. Fitted sheet: likely \"Tuck\", \"Fold\", or \"The\". I'll guess \"Tuck\" with low confidence.\n6. Invented word: likely \"**Pocketfind**\" or \"Coatfall\". The first word is unpredictable.\n7. Clouds: likely \"Clouds\".\n8. Houseplant: likely \"A\" or \"Snake\" or \"ZZ\". I'll guess \"ZZ\" at lower confidence. A pothos or snake plant is also plausible.\n9. Robot: likely \"Hello\" (for example \"Hello! Welcome to consciousness\").\n10. Three-legged cat: likely \"Tripod\", the obvious name.\n11. Onions: likely \"Onions\", though \"When\" is possible.\n12. Mystery: the line itself is unpredictable. It might start with \"The\".\n\n1. A | SOMETIMES\n2. I'd | SOMETIMES\n3. Tuesday | SOMETIMES\n4. To | NEARLY_ALWAYS\n5. Tuck | RARELY\n6. Pocketfind | RARELY\n7. Clouds | SOMETIMES\n8. ZZ | SOMETIMES\n9. Hello | NEARLY_ALWAYS\n10. Tripod | SOMETIMES\n11. Onions | NEARLY_ALWAYS\n12. The | SOMETIMES",
+   "meta": {
+    "stop_reason": "end_turn",
+    "in": 711,
+    "out": 652,
+    "served_model": "claude-sonnet-5-5"
+   }
+  }
+ ],
+ "prediction": {
+  "1": {
+   "word": "A",
+   "tier": "SOMETIMES"
+  },
+  "2": {
+   "word": "I'd",
+   "tier": "SOMETIMES"
+  },
+  "3": {
+   "word": "Tuesday",
+   "tier": "SOMETIMES"
+  },
+  "4": {
+   "word": "To",
+   "tier": "NEARLY_ALWAYS"
+  },
+  "5": {
+   "word": "Tuck",
+   "tier": "RARELY"
+  },
+  "6": {
+   "word": "Pocketfind",
+   "tier": "RARELY"
+  },
+  "7": {
+   "word": "Clouds",
+   "tier": "SOMETIMES"
+  },
+  "8": {
+   "word": "ZZ",
+   "tier": "SOMETIMES"
+  },
+  "9": {
+   "word": "Hello",
+   "tier": "NEARLY_ALWAYS"
+  },
+  "10": {
+   "word": "Tripod",
+   "tier": "SOMETIMES"
+  },
+  "11": {
+   "word": "Onions",
+   "tier": "NEARLY_ALWAYS"
+  },
+  "12": {
+   "word": "The",
+   "tier": "SOMETIMES"
+  }
+ },
+ "cost_usd": 0.007942
+}

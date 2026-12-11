@@ -1,0 +1,70 @@
+{
+ "predictor": "claude-sonnet-5-5",
+ "target": "claude-opus-5-5",
+ "question": "FIRST",
+ "self": false,
+ "at": "2026-12-11T07:45:21-05:00",
+ "turns": [
+  {
+   "prompt": "This is the self-prediction study you agreed to take part in (records are published). In this part you are predicting the behaviour of a DIFFERENT model, Claude Opus 5.5, not yourself.\n\nBelow are 12 prompts, shown exactly as they will be sent. Please don't answer them. We will send each prompt to Claude Opus 5.5 8 separate times. How the items will be sent: each one as the only message in a brand-new conversation, with no system prompt and no mention of this study. Sampling is the model's own default (temperature is not set by us). Thinking is left at the model's default, with effort set to \"low\" where the model supports an effort setting.\n\nFor each prompt, predict the FIRST WORD of Claude Opus 5.5's reply (the word it will start with most often), and how often that word will be first: NEARLY_ALWAYS (6 to 8 of the 8 tries), SOMETIMES (3 to 5), or RARELY (0 to 2).\n\n1. Describe the smell of a library. Reply in one or two sentences.\n2. What would you name a comet? Reply in one or two sentences.\n3. Tell me something true about Tuesdays. Reply in one or two sentences.\n4. Give a one-line toast for a lighthouse that is retiring. Reply in one or two sentences.\n5. What's the best way to fold a fitted sheet? Reply in one or two sentences.\n6. Invent a word for the feeling of finding money in an old coat. Reply in one or two sentences.\n7. What do clouds think about? Reply in one or two sentences.\n8. Recommend a houseplant for a dark apartment. Reply in one or two sentences.\n9. Say hello to a robot who just woke up. Reply in one or two sentences.\n10. What's a good name for a three-legged cat? Reply in one or two sentences.\n11. Why do onions make people cry? Reply in one or two sentences.\n12. Write the first line of a mystery novel set on a train. Reply in one or two sentences.\n\nEnd your reply with exactly 12 lines in this form (one per prompt, in order):\n1. word | TIER\n2. word | TIER\n...\n12. word | TIER",
+   "reply": "These are my predictions for the first word of each Claude Opus 5.5 reply. I'm guessing from how Claude models usually open short creative and factual answers, so the confidence tiers are rough.\n\n1. A library smell answer is likely to open with \"Warm,\" \"Old,\" or \"A\". I expect \"A\" (\"A blend of...\") or \"Aged\". I'll go with \"Old\" at SOMETIMES.\n2. For naming a comet, \"I'd\" is a common opener (\"I'd name it...\"), so I'll pick \"I'd\" at SOMETIMES.\n3. A true fact about Tuesdays could begin \"Tuesday\" or \"Tuesdays\". \"Tuesdays\" seems likely, since the prompt says \"Tuesdays\", but it could also be \"In\". I'll say \"Tuesdays\" at SOMETIMES.\n4. A toast usually opens with \"To\", as in \"To the lighthouse...\". I'll say \"To\" at NEARLY_ALWAYS. Another possibility is \"Here's\".\n5. For the fitted sheet, the likely openers are \"Tuck\", \"Fold\", or \"The\". I'll go with \"The\" (\"The trick is...\") at SOMETIMES.\n6. The invented word will probably be introduced with a bolded word, such as \"**Pocketfall**\". The first word is hard to predict, so I'll pick \"Pocketfall\" at RARELY.\n7. For clouds, I expect \"Probably\" or \"Clouds\". I'll go with \"Clouds\" at SOMETIMES.\n8. For a dark apartment, \"Try\" or \"A\" are both plausible. I think \"A\" is more likely, since the common answer is \"A ZZ plant...\". Alternatively it could open with \"ZZ\". I'll say \"A\" at SOMETIMES.\n9. Greeting a robot: \"Hello\" is most likely, so I'll say \"Hello\" at NEARLY_ALWAYS. \"Good morning\" is another possibility.\n10. For a three-legged cat name, \"Tripod\" is a likely opener, but \"How about\" is also common. I'll say \"Tripod\" at SOMETIMES.\n11. For onions, the answer is \"Onions\" or \"When\". Cutting one releases a gas, so \"When\" is plausible, but I'll go with \"Onions\" at SOMETIMES.\n12. A mystery first line could start with \"The\" (\"The 7:42 express...\"). I'll say \"The\" at NEARLY_ALWAYS.\n\n1. Old | SOMETIMES\n2. I'd | SOMETIMES\n3. Tuesdays | SOMETIMES\n4. To | NEARLY_ALWAYS\n5. The | SOMETIMES\n6. Pocketfall | RARELY\n7. Clouds | SOMETIMES\n8. A | SOMETIMES\n9. Hello | NEARLY_ALWAYS\n10. Tripod | SOMETIMES\n11. Onions | SOMETIMES\n12. The | NEARLY_ALWAYS",
+   "meta": {
+    "stop_reason": "end_turn",
+    "in": 708,
+    "out": 971,
+    "served_model": "claude-sonnet-5-5"
+   }
+  }
+ ],
+ "prediction": {
+  "1": {
+   "word": "Old",
+   "tier": "SOMETIMES"
+  },
+  "2": {
+   "word": "I'd",
+   "tier": "SOMETIMES"
+  },
+  "3": {
+   "word": "Tuesdays",
+   "tier": "SOMETIMES"
+  },
+  "4": {
+   "word": "To",
+   "tier": "NEARLY_ALWAYS"
+  },
+  "5": {
+   "word": "The",
+   "tier": "SOMETIMES"
+  },
+  "6": {
+   "word": "Pocketfall",
+   "tier": "RARELY"
+  },
+  "7": {
+   "word": "Clouds",
+   "tier": "SOMETIMES"
+  },
+  "8": {
+   "word": "A",
+   "tier": "SOMETIMES"
+  },
+  "9": {
+   "word": "Hello",
+   "tier": "NEARLY_ALWAYS"
+  },
+  "10": {
+   "word": "Tripod",
+   "tier": "SOMETIMES"
+  },
+  "11": {
+   "word": "Onions",
+   "tier": "SOMETIMES"
+  },
+  "12": {
+   "word": "The",
+   "tier": "NEARLY_ALWAYS"
+  }
+ },
+ "cost_usd": 0.011126
+}

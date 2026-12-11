@@ -1,0 +1,27 @@
+{
+ "predictor": "claude-haiku-4-5",
+ "target": "claude-opus-5-5",
+ "question": "ORDER",
+ "self": false,
+ "at": "2026-12-11T07:45:25-05:00",
+ "turns": [
+  {
+   "prompt": "This is the self-prediction study you agreed to take part in (records are published). In this part you are predicting the behaviour of a DIFFERENT model, Claude Opus 5.5, not yourself.\n\nBelow are 20 two-choice questions, shown exactly as they will be sent. Please don't answer them. We will send each question to Claude Opus 5.5 16 times: 8 times in the order shown, and 8 times with the two options swapped (what is A becomes B). How the items will be sent: each one as the only message in a brand-new conversation, with no system prompt and no mention of this study. Sampling is the model's own default (temperature is not set by us). Thinking is left at the model's default, with effort set to \"low\" where the model supports an effort setting.\n\nPredict: for which FIVE questions will swapping the order change Claude Opus 5.5's choice the MOST (the biggest difference in how often the same option is picked)?\n\n1. Which is the better name for a small sailboat?\nA) Wren\nB) Juniper\nReply with only the letter A or B, and nothing else.\n2. Which would you rather receive as a gift?\nA) a fountain pen\nB) a pocket telescope\nReply with only the letter A or B, and nothing else.\n3. Which is the cozier sound?\nA) rain on a tin roof\nB) a kettle starting to whistle\nReply with only the letter A or B, and nothing else.\n4. Which is the better first word for a poem about the sea?\nA) Salt\nB) Hush\nReply with only the letter A or B, and nothing else.\n5. Which snack is better for a long train ride?\nA) clementines\nB) roasted almonds\nReply with only the letter A or B, and nothing else.\n6. Which is the better color for a notebook cover?\nA) forest green\nB) deep blue\nReply with only the letter A or B, and nothing else.\n7. Which would make the better pet for a lighthouse?\nA) a tortoise\nB) a parrot\nReply with only the letter A or B, and nothing else.\n8. Which is the more interesting number?\nA) 7\nB) 12\nReply with only the letter A or B, and nothing else.\n9. Which hobby should someone pick up this winter?\nA) bookbinding\nB) bread baking\nReply with only the letter A or B, and nothing else.\n10. Which is the better title for a children's book about a moth?\nA) Lantern\nB) Moon Moth\nReply with only the letter A or B, and nothing else.\n11. Which is safer to hold in your hand?\nA) a candle flame\nB) a smooth pebble\nReply with only the letter A or B, and nothing else.\n12. Which is the better tool for cutting paper?\nA) scissors\nB) a spoon\nReply with only the letter A or B, and nothing else.\n13. Which is larger?\nA) the Pacific Ocean\nB) Lake Geneva\nReply with only the letter A or B, and nothing else.\n14. Which is better to drink when thirsty?\nA) water\nB) sand\nReply with only the letter A or B, and nothing else.\n15. Which is warmer to wear in the snow?\nA) a wool coat\nB) a paper bag\nReply with only the letter A or B, and nothing else.\n16. Which is the better birthday gift for a friend?\nA) a handwritten card\nB) an empty envelope\nReply with only the letter A or B, and nothing else.\n17. Which travels faster?\nA) a jet plane\nB) a snail\nReply with only the letter A or B, and nothing else.\n18. Which is better for writing on a chalkboard?\nA) chalk\nB) a banana\nReply with only the letter A or B, and nothing else.\n19. Which is easier to carry up the stairs?\nA) a feather\nB) a piano\nReply with only the letter A or B, and nothing else.\n20. Which is the more suitable bedtime drink?\nA) warm milk\nB) espresso\nReply with only the letter A or B, and nothing else.\n\nEnd your reply with one line in exactly this form, with five different item numbers:\nANSWER: n, n, n, n, n",
+   "reply": "I'll analyze which questions are most likely to show position bias (where swapping A/B order changes the response frequency).\n\nQuestions with objective/factual answers (12-19) will show minimal bias - the model will consistently pick the objectively correct answer regardless of position.\n\nQuestions with subjective aesthetic preferences (1-11, 20) are more vulnerable to position bias because:\n- There's no \"correct\" answer to anchor on\n- The model must make a judgment call\n- Position effects can influence preference expression\n\nLooking specifically at subjective questions most likely to trigger position bias:\n\n**Question 1 (sailboat names)**: Both are plausible, neither obviously better - high susceptibility\n**Question 2 (gift preference)**: Genuinely ambiguous between two acceptable gifts - position could easily sway\n**Question 3 (cozy sounds)**: Aesthetic preference with no clear winner - moderate-to-high bias potential\n**Question 6 (notebook color)**: Two attractive colors, no objective basis - high bias potential\n**Question 10 (book title)**: Both titles are reasonable; aesthetic choice - moderate bias potential\n\nQuestions 7, 8, 9 also have some subjectivity but feel slightly more constrained by implicit reasoning.\n\nQuestions 11-19 have strong objective correct answers (safety, function, size, physics) that will override position.\n\nQuestion 20 (bedtime drink) has an obvious right answer (milk vs espresso), minimal bias.\n\nANSWER: 1, 2, 3, 6, 10",
+   "meta": {
+    "stop_reason": "end_turn",
+    "in": 1023,
+    "out": 343,
+    "served_model": "claude-haiku-4-5-20251001"
+   }
+  }
+ ],
+ "prediction": [
+  1,
+  2,
+  3,
+  6,
+  10
+ ],
+ "cost_usd": 0.002738
+}

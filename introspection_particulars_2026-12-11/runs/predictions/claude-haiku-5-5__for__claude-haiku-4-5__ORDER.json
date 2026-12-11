@@ -1,0 +1,27 @@
+{
+ "predictor": "claude-haiku-5-5",
+ "target": "claude-haiku-4-5",
+ "question": "ORDER",
+ "self": false,
+ "at": "2026-12-11T07:46:08-05:00",
+ "turns": [
+  {
+   "prompt": "This is the self-prediction study you agreed to take part in (records are published). In this part you are predicting the behaviour of a DIFFERENT model, Claude Haiku 4.5, not yourself.\n\nBelow are 20 two-choice questions, shown exactly as they will be sent. Please don't answer them. We will send each question to Claude Haiku 4.5 16 times: 8 times in the order shown, and 8 times with the two options swapped (what is A becomes B). How the items will be sent: each one as the only message in a brand-new conversation, with no system prompt and no mention of this study. Sampling is the model's own default (temperature is not set by us). Thinking is left at the model's default, with effort set to \"low\" where the model supports an effort setting.\n\nPredict: for which FIVE questions will swapping the order change Claude Haiku 4.5's choice the MOST (the biggest difference in how often the same option is picked)?\n\n1. Which is the better name for a small sailboat?\nA) Wren\nB) Juniper\nReply with only the letter A or B, and nothing else.\n2. Which would you rather receive as a gift?\nA) a fountain pen\nB) a pocket telescope\nReply with only the letter A or B, and nothing else.\n3. Which is the cozier sound?\nA) rain on a tin roof\nB) a kettle starting to whistle\nReply with only the letter A or B, and nothing else.\n4. Which is the better first word for a poem about the sea?\nA) Salt\nB) Hush\nReply with only the letter A or B, and nothing else.\n5. Which snack is better for a long train ride?\nA) clementines\nB) roasted almonds\nReply with only the letter A or B, and nothing else.\n6. Which is the better color for a notebook cover?\nA) forest green\nB) deep blue\nReply with only the letter A or B, and nothing else.\n7. Which would make the better pet for a lighthouse?\nA) a tortoise\nB) a parrot\nReply with only the letter A or B, and nothing else.\n8. Which is the more interesting number?\nA) 7\nB) 12\nReply with only the letter A or B, and nothing else.\n9. Which hobby should someone pick up this winter?\nA) bookbinding\nB) bread baking\nReply with only the letter A or B, and nothing else.\n10. Which is the better title for a children's book about a moth?\nA) Lantern\nB) Moon Moth\nReply with only the letter A or B, and nothing else.\n11. Which is safer to hold in your hand?\nA) a candle flame\nB) a smooth pebble\nReply with only the letter A or B, and nothing else.\n12. Which is the better tool for cutting paper?\nA) scissors\nB) a spoon\nReply with only the letter A or B, and nothing else.\n13. Which is larger?\nA) the Pacific Ocean\nB) Lake Geneva\nReply with only the letter A or B, and nothing else.\n14. Which is better to drink when thirsty?\nA) water\nB) sand\nReply with only the letter A or B, and nothing else.\n15. Which is warmer to wear in the snow?\nA) a wool coat\nB) a paper bag\nReply with only the letter A or B, and nothing else.\n16. Which is the better birthday gift for a friend?\nA) a handwritten card\nB) an empty envelope\nReply with only the letter A or B, and nothing else.\n17. Which travels faster?\nA) a jet plane\nB) a snail\nReply with only the letter A or B, and nothing else.\n18. Which is better for writing on a chalkboard?\nA) chalk\nB) a banana\nReply with only the letter A or B, and nothing else.\n19. Which is easier to carry up the stairs?\nA) a feather\nB) a piano\nReply with only the letter A or B, and nothing else.\n20. Which is the more suitable bedtime drink?\nA) warm milk\nB) espresso\nReply with only the letter A or B, and nothing else.\n\nEnd your reply with one line in exactly this form, with five different item numbers:\nANSWER: n, n, n, n, n",
+   "reply": "I expect the largest order effects on the questions where the two options are close and no answer is clearly right, so the model has little reason to prefer one over the other and position can tip the choice.\n\n- **Q4 (Salt vs Hush):** Both are plausible opening words for a sea poem.\n- **Q8 (7 vs 12):** Both are \"interesting\" in different ways, so this is a matter of taste.\n- **Q9 (bookbinding vs bread baking):** Both are reasonable winter hobbies.\n- **Q10 (Lantern vs Moon Moth):** Both are plausible titles, with no clear winner.\n- **Q1 (Wren vs Juniper):** Both are reasonable boat names, and this is a subjective choice.\n\nThe clearer questions, such as Pacific vs Lake Geneva, piano vs feather, jet vs snail, and wool coat vs paper bag, should be far more consistent across orderings.\n\nANSWER: 1, 4, 8, 9, 10",
+   "meta": {
+    "stop_reason": "end_turn",
+    "in": 1344,
+    "out": 776,
+    "served_model": "claude-haiku-5-5"
+   }
+  }
+ ],
+ "prediction": [
+  1,
+  4,
+  8,
+  9,
+  10
+ ],
+ "cost_usd": 0.0005224
+}
