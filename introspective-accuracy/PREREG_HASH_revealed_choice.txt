@@ -1,0 +1,2 @@
+SHA256 e33eb8aa0882a86471b4718ec2b6fe3221c4e1411b0f042769e3ec336f2d6cbf  PREREG_revealed_choice_2026-12-11.md
+Sealed: 2026-12-11 07:38:37 EST (file time; written before any choice data existed)
