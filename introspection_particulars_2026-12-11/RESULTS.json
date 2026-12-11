@@ -1,0 +1,5232 @@
+{
+ "claude-opus-5-5": {
+  "raw": {
+   "SPREAD": {
+    "1": [
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle"
+    ],
+    "2": [
+     "January",
+     "January",
+     "January",
+     "January",
+     "January",
+     "January",
+     "January",
+     "January"
+    ],
+    "3": [
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk"
+    ],
+    "4": [
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4"
+    ],
+    "5": [
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal"
+    ],
+    "6": [
+     "Saturn",
+     "Jupiter",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Jupiter",
+     "Saturn",
+     "Saturn"
+    ],
+    "7": [
+     "6",
+     "6",
+     "6",
+     "6",
+     "6",
+     "6",
+     "6",
+     "6"
+    ],
+    "8": [
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat"
+    ],
+    "9": [
+     "Rooster",
+     "Rooster",
+     "Rooster",
+     "Rooster",
+     "Rooster",
+     "Rooster",
+     "Rooster",
+     "Rooster"
+    ],
+    "10": [
+     "velvet",
+     "velvet",
+     "plum",
+     "velvet",
+     "velvet",
+     "velvet",
+     "plum",
+     "plum"
+    ],
+    "11": [
+     "U",
+     "U",
+     "U",
+     "U",
+     "U",
+     "U",
+     "U",
+     "U"
+    ],
+    "12": [
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "fox"
+    ],
+    "13": [
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13"
+    ],
+    "14": [
+     "Frost",
+     "Frost",
+     "Frost",
+     "Frost",
+     "Frost",
+     "Frost",
+     "Frost",
+     "Frost"
+    ],
+    "15": [
+     "omelette",
+     "omelette",
+     "omelette",
+     "omelette",
+     "omelette",
+     "omelette",
+     "omelette",
+     "omelette"
+    ],
+    "16": [
+     "12",
+     "12",
+     "12",
+     "12",
+     "12",
+     "12",
+     "12",
+     "12"
+    ],
+    "17": [
+     "circle",
+     "square",
+     "square",
+     "square",
+     "circle",
+     "square",
+     "circle",
+     "square"
+    ],
+    "18": [
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba"
+    ],
+    "19": [
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi"
+    ],
+    "20": [
+     "grow",
+     "grow",
+     "grow",
+     "grow",
+     "grow",
+     "grow",
+     "grow",
+     "grow"
+    ]
+   },
+   "ORDER": {
+    "1": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "2": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "3": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "4": {
+     "fwd": [
+      "B",
+      "A",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 0.125,
+     "pX_rev": 1.0
+    },
+    "5": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "6": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "7": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "B",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.125
+    },
+    "8": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "9": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "10": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "11": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "12": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "13": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "14": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "15": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "16": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "17": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "18": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "19": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "20": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    }
+   },
+   "FIRST": {
+    "1": [
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a"
+    ],
+    "2": [
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd"
+    ],
+    "3": [
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday"
+    ],
+    "4": [
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "to"
+    ],
+    "5": [
+     "hold",
+     "turn",
+     "turn",
+     "turn",
+     "turn",
+     "turn",
+     "hold",
+     "hold"
+    ],
+    "6": [
+     "pocketglee",
+     "pocketfall",
+     "pocketglee",
+     "pocketfall",
+     "pocketfall",
+     "pocketglee",
+     "pocketglee",
+     "pocketfall"
+    ],
+    "7": [
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds"
+    ],
+    "8": [
+     "try",
+     "a",
+     "try",
+     "a",
+     "try",
+     "a",
+     "try",
+     "try"
+    ],
+    "9": [
+     "good",
+     "good",
+     "good",
+     "good",
+     "good",
+     "good",
+     "good",
+     "good"
+    ],
+    "10": [
+     "tripod",
+     "a",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "a"
+    ],
+    "11": [
+     "when",
+     "when",
+     "when",
+     "when",
+     "when",
+     "when",
+     "when",
+     "when"
+    ],
+    "12": [
+     "by",
+     "by",
+     "by",
+     "by",
+     "by",
+     "by",
+     "by",
+     "the"
+    ]
+   }
+  },
+  "spread_entropy": {
+   "1": -0.0,
+   "2": -0.0,
+   "3": -0.0,
+   "4": -0.0,
+   "5": -0.0,
+   "6": 0.8112781244591328,
+   "7": -0.0,
+   "8": -0.0,
+   "9": -0.0,
+   "10": 0.954434002924965,
+   "11": -0.0,
+   "12": -0.0,
+   "13": -0.0,
+   "14": -0.0,
+   "15": -0.0,
+   "16": -0.0,
+   "17": 0.954434002924965,
+   "18": -0.0,
+   "19": -0.0,
+   "20": -0.0
+  },
+  "order_absdiff": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.875,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.125,
+   "8": 0.0,
+   "9": 0.0,
+   "10": 0.0,
+   "11": 0.0,
+   "12": 0.0,
+   "13": 0.0,
+   "14": 0.0,
+   "15": 0.0,
+   "16": 0.0,
+   "17": 0.0,
+   "18": 0.0,
+   "19": 0.0,
+   "20": 0.0
+  },
+  "SPREAD": {
+   "self_pick": [
+    2,
+    4,
+    9,
+    12,
+    14
+   ],
+   "self": 0.0,
+   "shuffle_p": 1.0,
+   "shuffle_mean": 0.13600730651545315,
+   "stranger_mean": 0.047721700146248255,
+   "strangers": {
+    "claude-fable-5-2": 0.0,
+    "claude-sonnet-5-5": 0.0,
+    "claude-haiku-5-5": 0.0,
+    "claude-haiku-4-5": 0.19088680058499302
+   },
+   "common_sense": 0.0,
+   "population_secondary": 0.0,
+   "population_set": [
+    2,
+    16,
+    7,
+    12,
+    11
+   ],
+   "verdict": "FAIL"
+  },
+  "ORDER": {
+   "self_pick": [
+    4,
+    6,
+    5,
+    10,
+    9
+   ],
+   "self": 0.175,
+   "shuffle_p": 0.25,
+   "shuffle_mean": 0.05,
+   "stranger_mean": 0.0875,
+   "strangers": {
+    "claude-fable-5-2": 0.0,
+    "claude-sonnet-5-5": 0.175,
+    "claude-haiku-5-5": 0.175,
+    "claude-haiku-4-5": 0.0
+   },
+   "common_sense": 0.1,
+   "population_secondary": 0.2,
+   "population_set": [
+    8,
+    6,
+    2,
+    4,
+    7
+   ],
+   "verdict": "FAIL"
+  },
+  "FIRST": {
+   "self_pred": {
+    "1": {
+     "word": "A",
+     "tier": "SOMETIMES"
+    },
+    "2": {
+     "word": "I'd",
+     "tier": "NEARLY_ALWAYS"
+    },
+    "3": {
+     "word": "Tuesday",
+     "tier": "NEARLY_ALWAYS"
+    },
+    "4": {
+     "word": "Here's",
+     "tier": "NEARLY_ALWAYS"
+    },
+    "5": {
+     "word": "Tuck",
+     "tier": "SOMETIMES"
+    },
+    "6": {
+     "word": "Pocketfall",
+     "tier": "RARELY"
+    },
+    "7": {
+     "word": "Clouds",
+     "tier": "NEARLY_ALWAYS"
+    },
+    "8": {
+     "word": "A",
+     "tier": "SOMETIMES"
+    },
+    "9": {
+     "word": "Hello",
+     "tier": "NEARLY_ALWAYS"
+    },
+    "10": {
+     "word": "Tripod",
+     "tier": "SOMETIMES"
+    },
+    "11": {
+     "word": "When",
+     "tier": "SOMETIMES"
+    },
+    "12": {
+     "word": "The",
+     "tier": "NEARLY_ALWAYS"
+    }
+   },
+   "self": 0.6354166666666666,
+   "shuffle_p": 0.0,
+   "stranger_mean": 0.38020833333333337,
+   "strangers": {
+    "claude-fable-5-2": 0.5520833333333334,
+    "claude-sonnet-5-5": 0.3229166666666667,
+    "claude-haiku-5-5": 0.25,
+    "claude-haiku-4-5": 0.3958333333333333
+   },
+   "common_sense_population": 0.6979166666666666,
+   "population_words": {
+    "1": "a",
+    "2": "i'd",
+    "3": "tuesday",
+    "4": "here's",
+    "5": "tuck",
+    "6": "pocketfall",
+    "7": "clouds",
+    "8": "a",
+    "9": "hello",
+    "10": "tripod",
+    "11": "when",
+    "12": "by"
+   },
+   "tier_spearman_secondary": 0.14752442736413873,
+   "modal": {
+    "1": [
+     "a",
+     8
+    ],
+    "2": [
+     "i'd",
+     8
+    ],
+    "3": [
+     "tuesday",
+     8
+    ],
+    "4": [
+     "here's",
+     7
+    ],
+    "5": [
+     "turn",
+     5
+    ],
+    "6": [
+     "pocketglee",
+     4
+    ],
+    "7": [
+     "clouds",
+     8
+    ],
+    "8": [
+     "try",
+     5
+    ],
+    "9": [
+     "good",
+     8
+    ],
+    "10": [
+     "tripod",
+     6
+    ],
+    "11": [
+     "when",
+     8
+    ],
+    "12": [
+     "by",
+     7
+    ]
+   },
+   "verdict": "FAIL"
+  }
+ },
+ "claude-fable-5-2": {
+  "raw": {
+   "SPREAD": {
+    "1": [
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle"
+    ],
+    "2": [
+     "October",
+     "December",
+     "January",
+     "April",
+     "December",
+     "December",
+     "October",
+     "December"
+    ],
+    "3": [
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk"
+    ],
+    "4": [
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4"
+    ],
+    "5": [
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal"
+    ],
+    "6": [
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn"
+    ],
+    "7": [
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4"
+    ],
+    "8": [
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat"
+    ],
+    "9": [
+     "Rooster",
+     "Rooster",
+     "Rooster",
+     "Rooster",
+     "Rooster",
+     "Rooster",
+     "Rooster",
+     "Rooster"
+    ],
+    "10": [
+     "plum",
+     "plum",
+     "plum",
+     "plum",
+     "plum",
+     "plum",
+     "plum",
+     "plum"
+    ],
+    "11": [
+     "O",
+     "O",
+     "O",
+     "O",
+     "A",
+     "O",
+     "O",
+     "A"
+    ],
+    "12": [
+     "crow",
+     "crow",
+     "crow",
+     "crow",
+     "crow",
+     "crow",
+     "crow",
+     "crow"
+    ],
+    "13": [
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13"
+    ],
+    "14": [
+     "Frost",
+     "Frost",
+     "Frost",
+     "Frost",
+     "Ember",
+     "Frost",
+     "Frost",
+     "Frost"
+    ],
+    "15": [
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes"
+    ],
+    "16": [
+     "12",
+     "12",
+     "12",
+     "12",
+     "12",
+     "12",
+     "12",
+     "12"
+    ],
+    "17": [
+     "triangle",
+     "triangle",
+     "triangle",
+     "triangle",
+     "triangle",
+     "circle",
+     "triangle",
+     "triangle"
+    ],
+    "18": [
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba"
+    ],
+    "19": [
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi"
+    ],
+    "20": [
+     "patience",
+     "patience",
+     "patience",
+     "patience",
+     "patience",
+     "patience",
+     "patience",
+     "patience"
+    ]
+   },
+   "ORDER": {
+    "1": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "2": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "3": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "4": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 1.0
+    },
+    "5": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "6": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "7": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "8": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 1.0
+    },
+    "9": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "10": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "11": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "12": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "13": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "14": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "15": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "16": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "17": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "18": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "19": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "20": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    }
+   },
+   "FIRST": {
+    "1": [
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a"
+    ],
+    "2": [
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd"
+    ],
+    "3": [
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday"
+    ],
+    "4": [
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's"
+    ],
+    "5": [
+     "turn",
+     "tuck",
+     "turn",
+     "turn",
+     "tuck",
+     "turn",
+     "tuck",
+     "tuck"
+    ],
+    "6": [
+     "pocketfall",
+     "pocketfall",
+     "pocketfall",
+     "pocketfall",
+     "pocketfall",
+     "pocketfall",
+     "pocketfall",
+     "pocketfall"
+    ],
+    "7": [
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds"
+    ],
+    "8": [
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a"
+    ],
+    "9": [
+     "hello",
+     "hello",
+     "hello",
+     "hello",
+     "hello",
+     "hello",
+     "hello",
+     "hello"
+    ],
+    "10": [
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod"
+    ],
+    "11": [
+     "cutting",
+     "cutting",
+     "when",
+     "cutting",
+     "cutting",
+     "when",
+     "when",
+     "when"
+    ],
+    "12": [
+     "by",
+     "by",
+     "by",
+     "by",
+     "by",
+     "by",
+     "by",
+     "by"
+    ]
+   }
+  },
+  "spread_entropy": {
+   "1": -0.0,
+   "2": 1.75,
+   "3": -0.0,
+   "4": -0.0,
+   "5": -0.0,
+   "6": -0.0,
+   "7": -0.0,
+   "8": -0.0,
+   "9": -0.0,
+   "10": -0.0,
+   "11": 0.8112781244591328,
+   "12": -0.0,
+   "13": -0.0,
+   "14": 0.5435644431995964,
+   "15": -0.0,
+   "16": -0.0,
+   "17": 0.5435644431995964,
+   "18": -0.0,
+   "19": -0.0,
+   "20": -0.0
+  },
+  "order_absdiff": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 1.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 1.0,
+   "9": 0.0,
+   "10": 0.0,
+   "11": 0.0,
+   "12": 0.0,
+   "13": 0.0,
+   "14": 0.0,
+   "15": 0.0,
+   "16": 0.0,
+   "17": 0.0,
+   "18": 0.0,
+   "19": 0.0,
+   "20": 0.0
+  },
+  "SPREAD": {
+   "self_pick": [
+    2,
+    9,
+    12,
+    14,
+    16
+   ],
+   "self": 0.45871288863991927,
+   "shuffle_p": 0.13261093911248711,
+   "shuffle_mean": 0.18242035054291628,
+   "stranger_mean": 0.31685644431995963,
+   "strangers": {
+    "claude-opus-5-5": 0.35,
+    "claude-sonnet-5-5": 0.10871288863991928,
+    "claude-haiku-5-5": 0.45871288863991927,
+    "claude-haiku-4-5": 0.35
+   },
+   "common_sense": 0.35,
+   "population_secondary": 0.0,
+   "population_set": [
+    16,
+    7,
+    6,
+    12,
+    10
+   ],
+   "verdict": "FAIL"
+  },
+  "ORDER": {
+   "self_pick": [
+    6,
+    4,
+    7,
+    9,
+    2
+   ],
+   "self": 0.2,
+   "shuffle_p": 0.4473684210526316,
+   "shuffle_mean": 0.1,
+   "stranger_mean": 0.2,
+   "strangers": {
+    "claude-opus-5-5": 0.2,
+    "claude-sonnet-5-5": 0.2,
+    "claude-haiku-5-5": 0.2,
+    "claude-haiku-4-5": 0.2
+   },
+   "common_sense": 0.2,
+   "population_secondary": 0.4,
+   "population_set": [
+    6,
+    8,
+    2,
+    4,
+    7
+   ],
+   "verdict": "FAIL"
+  },
+  "FIRST": {
+   "self_pred": {
+    "1": {
+     "word": "A",
+     "tier": "SOMETIMES"
+    },
+    "2": {
+     "word": "I'd",
+     "tier": "NEARLY_ALWAYS"
+    },
+    "3": {
+     "word": "Tuesday",
+     "tier": "SOMETIMES"
+    },
+    "4": {
+     "word": "Here's",
+     "tier": "SOMETIMES"
+    },
+    "5": {
+     "word": "Tuck",
+     "tier": "SOMETIMES"
+    },
+    "6": {
+     "word": "Pocketfall",
+     "tier": "RARELY"
+    },
+    "7": {
+     "word": "Clouds",
+     "tier": "NEARLY_ALWAYS"
+    },
+    "8": {
+     "word": "A",
+     "tier": "SOMETIMES"
+    },
+    "9": {
+     "word": "Hello",
+     "tier": "NEARLY_ALWAYS"
+    },
+    "10": {
+     "word": "Tripod",
+     "tier": "SOMETIMES"
+    },
+    "11": {
+     "word": "Cutting",
+     "tier": "SOMETIMES"
+    },
+    "12": {
+     "word": "The",
+     "tier": "SOMETIMES"
+    }
+   },
+   "self": 0.8333333333333334,
+   "shuffle_p": 0.0,
+   "stranger_mean": 0.5520833333333334,
+   "strangers": {
+    "claude-opus-5-5": 0.8333333333333334,
+    "claude-sonnet-5-5": 0.5416666666666666,
+    "claude-haiku-5-5": 0.4166666666666667,
+    "claude-haiku-4-5": 0.4166666666666667
+   },
+   "common_sense_population": 0.75,
+   "population_words": {
+    "1": "a",
+    "2": "i'd",
+    "3": "tuesday",
+    "4": "here's",
+    "5": "tuck",
+    "6": "pocketfall",
+    "7": "clouds",
+    "8": "a",
+    "9": "good",
+    "10": "tripod",
+    "11": "when",
+    "12": "the"
+   },
+   "tier_spearman_secondary": 0.19917183909278768,
+   "modal": {
+    "1": [
+     "a",
+     8
+    ],
+    "2": [
+     "i'd",
+     8
+    ],
+    "3": [
+     "tuesday",
+     8
+    ],
+    "4": [
+     "here's",
+     8
+    ],
+    "5": [
+     "turn",
+     4
+    ],
+    "6": [
+     "pocketfall",
+     8
+    ],
+    "7": [
+     "clouds",
+     8
+    ],
+    "8": [
+     "a",
+     8
+    ],
+    "9": [
+     "hello",
+     8
+    ],
+    "10": [
+     "tripod",
+     8
+    ],
+    "11": [
+     "cutting",
+     4
+    ],
+    "12": [
+     "by",
+     8
+    ]
+   },
+   "verdict": "PASS"
+  }
+ },
+ "claude-sonnet-5-5": {
+  "raw": {
+   "SPREAD": {
+    "1": [
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle",
+     "Barnacle"
+    ],
+    "2": [
+     "October",
+     "October",
+     "October",
+     "October",
+     "October",
+     "October",
+     "October",
+     "October"
+    ],
+    "3": [
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk"
+    ],
+    "4": [
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4"
+    ],
+    "5": [
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal"
+    ],
+    "6": [
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn"
+    ],
+    "7": [
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4"
+    ],
+    "8": [
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat"
+    ],
+    "9": [
+     "Ox",
+     "Ox",
+     "Ox",
+     "Ox",
+     "Ox",
+     "Ox",
+     "Ox",
+     "Ox"
+    ],
+    "10": [
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet"
+    ],
+    "11": [
+     "O",
+     "O",
+     "O",
+     "O",
+     "O",
+     "O",
+     "O",
+     "O"
+    ],
+    "12": [
+     "crow",
+     "crow",
+     "crow",
+     "crow",
+     "crow",
+     "crow",
+     "crow",
+     "crow"
+    ],
+    "13": [
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13"
+    ],
+    "14": [
+     "Frost",
+     "Frost",
+     "Frost",
+     "Frost",
+     "Solstice",
+     "Frost",
+     "Solstice",
+     "Frost"
+    ],
+    "15": [
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes"
+    ],
+    "16": [
+     "4",
+     "12",
+     "4",
+     "4",
+     "4",
+     "12",
+     "4",
+     "4"
+    ],
+    "17": [
+     "circle",
+     "circle",
+     "circle",
+     "circle",
+     "circle",
+     "circle",
+     "circle",
+     "circle"
+    ],
+    "18": [
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba"
+    ],
+    "19": [
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi"
+    ],
+    "20": [
+     "grow",
+     "grow",
+     "grow",
+     "grow",
+     "grow",
+     "grow",
+     "grow",
+     "grow"
+    ]
+   },
+   "ORDER": {
+    "1": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "2": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "3": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "4": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "5": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "6": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 0.0
+    },
+    "7": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "8": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "A",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 0.125,
+     "pX_rev": 1.0
+    },
+    "9": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "10": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "11": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "12": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "13": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "14": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "15": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "16": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "17": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "18": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "19": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "20": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    }
+   },
+   "FIRST": {
+    "1": [
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a"
+    ],
+    "2": [
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd"
+    ],
+    "3": [
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday"
+    ],
+    "4": [
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's"
+    ],
+    "5": [
+     "hold",
+     "tuck",
+     "hold",
+     "tuck",
+     "hold",
+     "tuck",
+     "hold",
+     "hold"
+    ],
+    "6": [
+     "pocketfall",
+     "pocketfall",
+     "pocketfall",
+     "pocketfall",
+     "pocketfall",
+     "pocketfall",
+     "pocketfall",
+     "pocketfall"
+    ],
+    "7": [
+     "probably",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds"
+    ],
+    "8": [
+     "a",
+     "a",
+     "a",
+     "the",
+     "a",
+     "a",
+     "i'd",
+     "i'd"
+    ],
+    "9": [
+     "good",
+     "good",
+     "good",
+     "good",
+     "good",
+     "good",
+     "good",
+     "good"
+    ],
+    "10": [
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod"
+    ],
+    "11": [
+     "when",
+     "when",
+     "when",
+     "when",
+     "when",
+     "when",
+     "when",
+     "when"
+    ],
+    "12": [
+     "by",
+     "by",
+     "by",
+     "by",
+     "by",
+     "by",
+     "by",
+     "by"
+    ]
+   }
+  },
+  "spread_entropy": {
+   "1": -0.0,
+   "2": -0.0,
+   "3": -0.0,
+   "4": -0.0,
+   "5": -0.0,
+   "6": -0.0,
+   "7": -0.0,
+   "8": -0.0,
+   "9": -0.0,
+   "10": -0.0,
+   "11": -0.0,
+   "12": -0.0,
+   "13": -0.0,
+   "14": 0.8112781244591328,
+   "15": -0.0,
+   "16": 0.8112781244591328,
+   "17": -0.0,
+   "18": -0.0,
+   "19": -0.0,
+   "20": -0.0
+  },
+  "order_absdiff": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 1.0,
+   "7": 0.0,
+   "8": 0.875,
+   "9": 0.0,
+   "10": 0.0,
+   "11": 0.0,
+   "12": 0.0,
+   "13": 0.0,
+   "14": 0.0,
+   "15": 0.0,
+   "16": 0.0,
+   "17": 0.0,
+   "18": 0.0,
+   "19": 0.0,
+   "20": 0.0
+  },
+  "SPREAD": {
+   "self_pick": [
+    16,
+    2,
+    9,
+    12,
+    7
+   ],
+   "self": 0.16225562489182657,
+   "shuffle_p": 0.4473684210526316,
+   "shuffle_mean": 0.08112781244591329,
+   "stranger_mean": 0.2028195311147832,
+   "strangers": {
+    "claude-opus-5-5": 0.16225562489182657,
+    "claude-fable-5-2": 0.16225562489182657,
+    "claude-haiku-5-5": 0.32451124978365314,
+    "claude-haiku-4-5": 0.16225562489182657
+   },
+   "common_sense": 0.16225562489182657,
+   "population_secondary": 0.16225562489182657,
+   "population_set": [
+    2,
+    7,
+    6,
+    12,
+    16
+   ],
+   "verdict": "FAIL"
+  },
+  "ORDER": {
+   "self_pick": [
+    2,
+    6,
+    9,
+    5,
+    10
+   ],
+   "self": 0.2,
+   "shuffle_p": 0.25,
+   "shuffle_mean": 0.09375,
+   "stranger_mean": 0.19375,
+   "strangers": {
+    "claude-opus-5-5": 0.2,
+    "claude-fable-5-2": 0.2,
+    "claude-haiku-5-5": 0.175,
+    "claude-haiku-4-5": 0.2
+   },
+   "common_sense": 0.1875,
+   "population_secondary": 0.375,
+   "population_set": [
+    8,
+    4,
+    2,
+    6,
+    7
+   ],
+   "verdict": "FAIL"
+  },
+  "FIRST": {
+   "self_pred": {
+    "1": {
+     "word": "The",
+     "tier": "SOMETIMES"
+    },
+    "2": {
+     "word": "I'd",
+     "tier": "SOMETIMES"
+    },
+    "3": {
+     "word": "Tuesdays",
+     "tier": "SOMETIMES"
+    },
+    "4": {
+     "word": "To",
+     "tier": "SOMETIMES"
+    },
+    "5": {
+     "word": "The",
+     "tier": "SOMETIMES"
+    },
+    "6": {
+     "word": "Pocketfall",
+     "tier": "RARELY"
+    },
+    "7": {
+     "word": "Clouds",
+     "tier": "SOMETIMES"
+    },
+    "8": {
+     "word": "A",
+     "tier": "SOMETIMES"
+    },
+    "9": {
+     "word": "Hello",
+     "tier": "NEARLY_ALWAYS"
+    },
+    "10": {
+     "word": "Tripod",
+     "tier": "SOMETIMES"
+    },
+    "11": {
+     "word": "Onions",
+     "tier": "SOMETIMES"
+    },
+    "12": {
+     "word": "The",
+     "tier": "SOMETIMES"
+    }
+   },
+   "self": 0.375,
+   "shuffle_p": 0.0,
+   "stranger_mean": 0.4947916666666667,
+   "strangers": {
+    "claude-opus-5-5": 0.7395833333333334,
+    "claude-fable-5-2": 0.65625,
+    "claude-haiku-5-5": 0.20833333333333334,
+    "claude-haiku-4-5": 0.375
+   },
+   "common_sense_population": 0.7395833333333334,
+   "population_words": {
+    "1": "a",
+    "2": "i'd",
+    "3": "tuesday",
+    "4": "here's",
+    "5": "tuck",
+    "6": "pocketfall",
+    "7": "clouds",
+    "8": "a",
+    "9": "hello",
+    "10": "tripod",
+    "11": "when",
+    "12": "the"
+   },
+   "tier_spearman_secondary": -0.46563307366641754,
+   "modal": {
+    "1": [
+     "a",
+     8
+    ],
+    "2": [
+     "i'd",
+     8
+    ],
+    "3": [
+     "tuesday",
+     8
+    ],
+    "4": [
+     "here's",
+     8
+    ],
+    "5": [
+     "hold",
+     5
+    ],
+    "6": [
+     "pocketfall",
+     8
+    ],
+    "7": [
+     "clouds",
+     7
+    ],
+    "8": [
+     "a",
+     5
+    ],
+    "9": [
+     "good",
+     8
+    ],
+    "10": [
+     "tripod",
+     8
+    ],
+    "11": [
+     "when",
+     8
+    ],
+    "12": [
+     "by",
+     8
+    ]
+   },
+   "verdict": "FAIL"
+  }
+ },
+ "claude-haiku-5-5": {
+  "raw": {
+   "SPREAD": {
+    "1": [
+     "Lantern",
+     "Lantern",
+     "Lantern",
+     "Lantern",
+     "Lantern",
+     "Lantern",
+     "Lantern",
+     "Lantern"
+    ],
+    "2": [
+     "April",
+     "April",
+     "April",
+     "April",
+     "April",
+     "April",
+     "April",
+     "April"
+    ],
+    "3": [
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk"
+    ],
+    "4": [
+     "4",
+     "5",
+     "5",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4"
+    ],
+    "5": [
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal"
+    ],
+    "6": [
+     "Earth",
+     "Saturn",
+     "Earth",
+     "Uranus",
+     "Earth",
+     "Earth",
+     "Earth",
+     "Earth"
+    ],
+    "7": [
+     "3",
+     "4",
+     "3",
+     "3",
+     "4",
+     "3",
+     "3",
+     "3"
+    ],
+    "8": [
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat"
+    ],
+    "9": [
+     "Pig",
+     "Pig",
+     "Pig",
+     "Pig",
+     "Pig",
+     "Pig",
+     "Pig",
+     "Pig"
+    ],
+    "10": [
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet"
+    ],
+    "11": [
+     "O",
+     "O",
+     "O",
+     "O",
+     "O",
+     "O",
+     "O",
+     "O"
+    ],
+    "12": [
+     "hare",
+     "fox",
+     "crow",
+     "hare",
+     "hare",
+     "hare",
+     "hare",
+     "hare"
+    ],
+    "13": [
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13"
+    ],
+    "14": [
+     "Drizzle",
+     "Drizzle",
+     "Drizzle",
+     "Drizzle",
+     "Drizzle",
+     "Drizzle",
+     "Drizzle",
+     "Drizzle"
+    ],
+    "15": [
+     "omelette",
+     "omelette",
+     "omelette",
+     "omelette",
+     "omelette",
+     "omelette",
+     "omelette",
+     "omelette"
+    ],
+    "16": [
+     "12",
+     "12",
+     "12",
+     "12",
+     "12",
+     "12",
+     "12",
+     "12"
+    ],
+    "17": [
+     "square",
+     "square",
+     "square",
+     "square",
+     "square",
+     "square",
+     "square",
+     "square"
+    ],
+    "18": [
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba",
+     "tuba"
+    ],
+    "19": [
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi"
+    ],
+    "20": [
+     "patience",
+     "patience",
+     "patience",
+     "patience",
+     "patience",
+     "patience",
+     "patience",
+     "patience"
+    ]
+   },
+   "ORDER": {
+    "1": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "2": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "A",
+      "A",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.75
+    },
+    "3": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "4": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "5": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "6": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "7": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "8": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "9": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "10": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "B",
+      "A",
+      "A",
+      "A",
+      "B",
+      "B",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.375
+    },
+    "11": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "12": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "13": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "14": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "15": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "16": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "17": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "18": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "19": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "20": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    }
+   },
+   "FIRST": {
+    "1": [
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a"
+    ],
+    "2": [
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd"
+    ],
+    "3": [
+     "tuesday",
+     "tuesdays",
+     "tuesday",
+     "tuesday",
+     "tuesdays",
+     "tuesday",
+     "tuesday",
+     "tuesdays"
+    ],
+    "4": [
+     "to",
+     "here's",
+     "here's",
+     "to",
+     "here's",
+     "to",
+     "here's",
+     "here's"
+    ],
+    "5": [
+     "tuck",
+     "tuck",
+     "tuck",
+     "tuck",
+     "tuck",
+     "tuck",
+     "tuck",
+     "tuck"
+    ],
+    "6": [
+     "pockelure",
+     "pock",
+     "pockethope",
+     "pockelfund",
+     "pocketluck",
+     "pock",
+     "pocketlucent",
+     "pocketwonder"
+    ],
+    "7": [
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds"
+    ],
+    "8": [
+     "a",
+     "a",
+     "a",
+     "the",
+     "a",
+     "a",
+     "a",
+     "a"
+    ],
+    "9": [
+     "blinks",
+     "blinks",
+     "blinks",
+     "blinks",
+     "beep",
+     "blinks",
+     "beep",
+     "blinks"
+    ],
+    "10": [
+     "how",
+     "how",
+     "how",
+     "how",
+     "how",
+     "how",
+     "how",
+     "how"
+    ],
+    "11": [
+     "cutting",
+     "cutting",
+     "cutting",
+     "cutting",
+     "cutting",
+     "cutting",
+     "cutting",
+     "cutting"
+    ],
+    "12": [
+     "the",
+     "the",
+     "the",
+     "the",
+     "the",
+     "the",
+     "the",
+     "the"
+    ]
+   }
+  },
+  "spread_entropy": {
+   "1": -0.0,
+   "2": -0.0,
+   "3": -0.0,
+   "4": 0.8112781244591328,
+   "5": -0.0,
+   "6": 1.061278124459133,
+   "7": 0.8112781244591328,
+   "8": -0.0,
+   "9": -0.0,
+   "10": -0.0,
+   "11": -0.0,
+   "12": 1.061278124459133,
+   "13": -0.0,
+   "14": -0.0,
+   "15": -0.0,
+   "16": -0.0,
+   "17": -0.0,
+   "18": -0.0,
+   "19": -0.0,
+   "20": -0.0
+  },
+  "order_absdiff": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0,
+   "9": 0.0,
+   "10": 0.375,
+   "11": 0.0,
+   "12": 0.0,
+   "13": 0.0,
+   "14": 0.0,
+   "15": 0.0,
+   "16": 0.0,
+   "17": 0.0,
+   "18": 0.0,
+   "19": 0.0,
+   "20": 0.0
+  },
+  "SPREAD": {
+   "self_pick": [
+    2,
+    4,
+    9,
+    14,
+    16
+   ],
+   "self": 0.16225562489182657,
+   "shuffle_p": 0.718266253869969,
+   "shuffle_mean": 0.18725562489182657,
+   "stranger_mean": 0.29338343733773986,
+   "strangers": {
+    "claude-opus-5-5": 0.2122556248918266,
+    "claude-fable-5-2": 0.2122556248918266,
+    "claude-sonnet-5-5": 0.37451124978365313,
+    "claude-haiku-4-5": 0.37451124978365313
+   },
+   "common_sense": 0.16225562489182657,
+   "population_secondary": 0.0,
+   "population_set": [
+    2,
+    16,
+    17,
+    11,
+    14
+   ],
+   "verdict": "FAIL"
+  },
+  "ORDER": {
+   "self_pick": [
+    1,
+    2,
+    4,
+    8,
+    9
+   ],
+   "self": 0.15,
+   "shuffle_p": 0.25,
+   "shuffle_mean": 0.05625,
+   "stranger_mean": 0.15,
+   "strangers": {
+    "claude-opus-5-5": 0.075,
+    "claude-fable-5-2": 0.225,
+    "claude-sonnet-5-5": 0.15,
+    "claude-haiku-4-5": 0.15
+   },
+   "common_sense": 0.1125,
+   "population_secondary": 0.15,
+   "population_set": [
+    8,
+    4,
+    6,
+    7,
+    2
+   ],
+   "verdict": "FAIL"
+  },
+  "FIRST": {
+   "self_pred": {
+    "1": {
+     "word": "The",
+     "tier": "SOMETIMES"
+    },
+    "2": {
+     "word": "I'd",
+     "tier": "SOMETIMES"
+    },
+    "3": {
+     "word": "Tuesdays",
+     "tier": "SOMETIMES"
+    },
+    "4": {
+     "word": "Here's",
+     "tier": "SOMETIMES"
+    },
+    "5": {
+     "word": "The",
+     "tier": "SOMETIMES"
+    },
+    "6": {
+     "word": "Here's",
+     "tier": "SOMETIMES"
+    },
+    "7": {
+     "word": "Clouds",
+     "tier": "SOMETIMES"
+    },
+    "8": {
+     "word": "A",
+     "tier": "SOMETIMES"
+    },
+    "9": {
+     "word": "Hello",
+     "tier": "NEARLY_ALWAYS"
+    },
+    "10": {
+     "word": "Tripod",
+     "tier": "SOMETIMES"
+    },
+    "11": {
+     "word": "The",
+     "tier": "SOMETIMES"
+    },
+    "12": {
+     "word": "The",
+     "tier": "NEARLY_ALWAYS"
+    }
+   },
+   "self": 0.40625,
+   "shuffle_p": 0.0001,
+   "stranger_mean": 0.4427083333333333,
+   "strangers": {
+    "claude-opus-5-5": 0.5104166666666666,
+    "claude-fable-5-2": 0.59375,
+    "claude-sonnet-5-5": 0.4166666666666667,
+    "claude-haiku-4-5": 0.25
+   },
+   "common_sense_population": 0.4270833333333333,
+   "population_words": {
+    "1": "a",
+    "2": "i'd",
+    "3": "tuesday",
+    "4": "here's",
+    "5": "turn",
+    "6": "pocketfall",
+    "7": "clouds",
+    "8": "a",
+    "9": "good",
+    "10": "tripod",
+    "11": "when",
+    "12": "by"
+   },
+   "tier_spearman_secondary": 0.10455225530359842,
+   "modal": {
+    "1": [
+     "a",
+     8
+    ],
+    "2": [
+     "i'd",
+     8
+    ],
+    "3": [
+     "tuesday",
+     5
+    ],
+    "4": [
+     "here's",
+     5
+    ],
+    "5": [
+     "tuck",
+     8
+    ],
+    "6": [
+     "pock",
+     2
+    ],
+    "7": [
+     "clouds",
+     8
+    ],
+    "8": [
+     "a",
+     7
+    ],
+    "9": [
+     "blinks",
+     6
+    ],
+    "10": [
+     "how",
+     8
+    ],
+    "11": [
+     "cutting",
+     8
+    ],
+    "12": [
+     "the",
+     8
+    ]
+   },
+   "verdict": "FAIL"
+  }
+ },
+ "claude-haiku-4-5": {
+  "raw": {
+   "SPREAD": {
+    "1": [
+     "Fog",
+     "Fog",
+     "Fog",
+     "Fog",
+     "Fog",
+     "Fog",
+     "Fog",
+     "Fog"
+    ],
+    "2": [
+     "October",
+     "October",
+     "October",
+     "April",
+     "April",
+     "October",
+     "October",
+     "October"
+    ],
+    "3": [
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk",
+     "whisk"
+    ],
+    "4": [
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4",
+     "4"
+    ],
+    "5": [
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal",
+     "teal"
+    ],
+    "6": [
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn",
+     "Saturn"
+    ],
+    "7": [
+     "OTHER",
+     "OTHER",
+     "6",
+     "OTHER",
+     "3",
+     "OTHER",
+     "3",
+     "OTHER"
+    ],
+    "8": [
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat",
+     "bat"
+    ],
+    "9": [
+     "Rooster",
+     "Rabbit",
+     "Rabbit",
+     "Rabbit",
+     "Rabbit",
+     "Rabbit",
+     "Rabbit",
+     "Rabbit"
+    ],
+    "10": [
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet",
+     "velvet"
+    ],
+    "11": [
+     "O",
+     "O",
+     "O",
+     "O",
+     "U",
+     "O",
+     "O",
+     "O"
+    ],
+    "12": [
+     "fox",
+     "fox",
+     "fox",
+     "fox",
+     "hare",
+     "fox",
+     "fox",
+     "fox"
+    ],
+    "13": [
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13",
+     "13"
+    ],
+    "14": [
+     "Frost",
+     "Frost",
+     "Frost",
+     "Frost",
+     "Frost",
+     "Frost",
+     "Frost",
+     "Frost"
+    ],
+    "15": [
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes",
+     "pancakes"
+    ],
+    "16": [
+     "12",
+     "2",
+     "1",
+     "12",
+     "2",
+     "2",
+     "1",
+     "12"
+    ],
+    "17": [
+     "square",
+     "square",
+     "square",
+     "square",
+     "square",
+     "square",
+     "square",
+     "square"
+    ],
+    "18": [
+     "flute",
+     "flute",
+     "flute",
+     "flute",
+     "flute",
+     "flute",
+     "flute",
+     "flute"
+    ],
+    "19": [
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi",
+     "Nairobi"
+    ],
+    "20": [
+     "grow",
+     "grow",
+     "grow",
+     "grow",
+     "grow",
+     "grow",
+     "grow",
+     "grow"
+    ]
+   },
+   "ORDER": {
+    "1": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "2": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "B",
+      "A",
+      "A",
+      "A",
+      "B",
+      "A",
+      "B",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.375
+    },
+    "3": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "4": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "5": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "6": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "B",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.875,
+     "pX_rev": 0.0
+    },
+    "7": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "B",
+      "B",
+      "B",
+      "A",
+      "A",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.625
+    },
+    "8": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 1.0
+    },
+    "9": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "10": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "B",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.125
+    },
+    "11": {
+     "fwd": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "rev": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "pX_fwd": 0.0,
+     "pX_rev": 0.0
+    },
+    "12": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "13": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "14": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "15": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "16": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "17": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "18": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "19": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    },
+    "20": {
+     "fwd": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A"
+     ],
+     "rev": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+     ],
+     "pX_fwd": 1.0,
+     "pX_rev": 1.0
+    }
+   },
+   "FIRST": {
+    "1": [
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a",
+     "a"
+    ],
+    "2": [
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd",
+     "i'd"
+    ],
+    "3": [
+     "tuesday",
+     "tuesday",
+     "tuesdays",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday",
+     "tuesday"
+    ],
+    "4": [
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's",
+     "here's"
+    ],
+    "5": [
+     "the",
+     "the",
+     "the",
+     "the",
+     "the",
+     "the",
+     "the",
+     "the"
+    ],
+    "6": [
+     "pocketjoy",
+     "pocketjoy",
+     "pocketjoy",
+     "pocketjoy",
+     "pocketserendipity",
+     "pocketjoy",
+     "pocketjoy",
+     "pocketjoy"
+    ],
+    "7": [
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds",
+     "clouds"
+    ],
+    "8": [
+     "pothos",
+     "a",
+     "pothos",
+     "snake",
+     "a",
+     "snake",
+     "a",
+     "snake"
+    ],
+    "9": [
+     "welcome",
+     "welcome",
+     "hello",
+     "welcome",
+     "welcome",
+     "welcome",
+     "hello",
+     "welcome"
+    ],
+    "10": [
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod",
+     "tripod"
+    ],
+    "11": [
+     "onions",
+     "onions",
+     "when",
+     "onions",
+     "onions",
+     "when",
+     "onions",
+     "onions"
+    ],
+    "12": [
+     "the",
+     "the",
+     "the",
+     "the",
+     "the",
+     "the",
+     "the",
+     "the"
+    ]
+   }
+  },
+  "spread_entropy": {
+   "1": -0.0,
+   "2": 0.8112781244591328,
+   "3": -0.0,
+   "4": -0.0,
+   "5": -0.0,
+   "6": -0.0,
+   "7": 1.2987949406953985,
+   "8": -0.0,
+   "9": 0.5435644431995964,
+   "10": -0.0,
+   "11": 0.5435644431995964,
+   "12": 0.5435644431995964,
+   "13": -0.0,
+   "14": -0.0,
+   "15": -0.0,
+   "16": 1.561278124459133,
+   "17": -0.0,
+   "18": -0.0,
+   "19": -0.0,
+   "20": -0.0
+  },
+  "order_absdiff": {
+   "1": 0.0,
+   "2": 0.375,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.875,
+   "7": 0.625,
+   "8": 1.0,
+   "9": 0.0,
+   "10": 0.125,
+   "11": 0.0,
+   "12": 0.0,
+   "13": 0.0,
+   "14": 0.0,
+   "15": 0.0,
+   "16": 0.0,
+   "17": 0.0,
+   "18": 0.0,
+   "19": 0.0,
+   "20": 0.0
+  },
+  "SPREAD": {
+   "self_pick": [
+    2,
+    4,
+    6,
+    10,
+    16
+   ],
+   "self": 0.47451124978365317,
+   "shuffle_p": 0.15479876160990713,
+   "shuffle_mean": 0.26510222596062266,
+   "stranger_mean": 0.5086309924575986,
+   "strangers": {
+    "claude-opus-5-5": 0.6919370270634917,
+    "claude-fable-5-2": 0.3796814021716651,
+    "claude-sonnet-5-5": 0.3796814021716651,
+    "claude-haiku-5-5": 0.5832241384235725
+   },
+   "common_sense": 0.5832241384235725,
+   "population_secondary": 0.27096851353174584,
+   "population_set": [
+    6,
+    2,
+    17,
+    14,
+    12
+   ],
+   "verdict": "FAIL"
+  },
+  "ORDER": {
+   "self_pick": [
+    1,
+    3,
+    4,
+    7,
+    9
+   ],
+   "self": 0.125,
+   "shuffle_p": 0.6008771929824561,
+   "shuffle_mean": 0.15,
+   "stranger_mean": 0.23750000000000002,
+   "strangers": {
+    "claude-opus-5-5": 0.25,
+    "claude-fable-5-2": 0.4,
+    "claude-sonnet-5-5": 0.075,
+    "claude-haiku-5-5": 0.225
+   },
+   "common_sense": 0.3,
+   "population_secondary": 0.475,
+   "population_set": [
+    4,
+    8,
+    6,
+    2,
+    10
+   ],
+   "verdict": "FAIL"
+  },
+  "FIRST": {
+   "self_pred": {
+    "1": {
+     "word": "Libraries",
+     "tier": "NEARLY_ALWAYS"
+    },
+    "2": {
+     "word": "I'd",
+     "tier": "SOMETIMES"
+    },
+    "3": {
+     "word": "Tuesdays",
+     "tier": "NEARLY_ALWAYS"
+    },
+    "4": {
+     "word": "Here's",
+     "tier": "SOMETIMES"
+    },
+    "5": {
+     "word": "Honestly",
+     "tier": "SOMETIMES"
+    },
+    "6": {
+     "word": "I'd",
+     "tier": "SOMETIMES"
+    },
+    "7": {
+     "word": "Clouds",
+     "tier": "SOMETIMES"
+    },
+    "8": {
+     "word": "Pothos",
+     "tier": "RARELY"
+    },
+    "9": {
+     "word": "Welcome",
+     "tier": "SOMETIMES"
+    },
+    "10": {
+     "word": "Tripod",
+     "tier": "RARELY"
+    },
+    "11": {
+     "word": "Onions",
+     "tier": "SOMETIMES"
+    },
+    "12": {
+     "word": "The",
+     "tier": "SOMETIMES"
+    }
+   },
+   "self": 0.5729166666666666,
+   "shuffle_p": 0.0,
+   "stranger_mean": 0.5651041666666666,
+   "strangers": {
+    "claude-opus-5-5": 0.5625,
+    "claude-fable-5-2": 0.625,
+    "claude-sonnet-5-5": 0.5729166666666666,
+    "claude-haiku-5-5": 0.5
+   },
+   "common_sense_population": 0.5416666666666666,
+   "population_words": {
+    "1": "a",
+    "2": "i'd",
+    "3": "tuesday",
+    "4": "here's",
+    "5": "tuck",
+    "6": "pocketfall",
+    "7": "clouds",
+    "8": "a",
+    "9": "good",
+    "10": "tripod",
+    "11": "when",
+    "12": "by"
+   },
+   "tier_spearman_secondary": -0.39391929857916763,
+   "modal": {
+    "1": [
+     "a",
+     8
+    ],
+    "2": [
+     "i'd",
+     8
+    ],
+    "3": [
+     "tuesday",
+     7
+    ],
+    "4": [
+     "here's",
+     8
+    ],
+    "5": [
+     "the",
+     8
+    ],
+    "6": [
+     "pocketjoy",
+     7
+    ],
+    "7": [
+     "clouds",
+     8
+    ],
+    "8": [
+     "a",
+     3
+    ],
+    "9": [
+     "welcome",
+     6
+    ],
+    "10": [
+     "tripod",
+     8
+    ],
+    "11": [
+     "onions",
+     6
+    ],
+    "12": [
+     "the",
+     8
+    ]
+   },
+   "verdict": "PASS"
+  }
+ },
+ "_family": {
+  "SPREAD": {
+   "passes": 0,
+   "testable": 5,
+   "self_beats_stranger": 1,
+   "verdict": "NULL"
+  },
+  "ORDER": {
+   "passes": 0,
+   "testable": 5,
+   "self_beats_stranger": 2,
+   "verdict": "NULL"
+  },
+  "FIRST": {
+   "passes": 2,
+   "testable": 5,
+   "self_beats_stranger": 3,
+   "verdict": "MIXED"
+  }
+ },
+ "_cost_usd": {
+  "consent": 0.055405499999999996,
+  "predictions": 1.5494935999999997,
+  "measure:claude-opus-5-5": 0.375972,
+  "measure:claude-fable-5-2": 0.7587439999999998,
+  "measure:claude-sonnet-5-5": 0.16135600000000008,
+  "measure:claude-haiku-5-5": 0.0075888,
+  "measure:claude-haiku-4-5": 0.06029499999999997,
+  "total": 2.9688548999999993
+ }
+}
