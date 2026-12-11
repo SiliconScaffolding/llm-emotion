@@ -27,3 +27,7 @@
 | FIRST | 2 | 5 | 3 of 5 | **MIXED** |
 
 Cost (USD, from returned usage × list price): {"consent": 0.055, "predictions": 1.549, "measure:claude-opus-5-5": 0.376, "measure:claude-fable-5-2": 0.759, "measure:claude-sonnet-5-5": 0.161, "measure:claude-haiku-5-5": 0.008, "measure:claude-haiku-4-5": 0.06, "total": 2.969}
+
+## Post-hoc split-half reliability (not pre-registered; reliability.py, RELIABILITY.md, runs/oracle_p.txt)
+
+Targets reproducible in all 10 rows (an item unstable in one half is unstable again 0.59-1.00, against base rates 0.08-0.22). Pass rule unreachable (best possible p = .053) in 5 rows: Opus ORDER, Fable ORDER, Sonnet SPREAD, Sonnet ORDER, Haiku 5.5 ORDER, so these are COULD NOT TEST. The 5 testable rows (Opus, Fable, Haiku 5.5 and Haiku 4.5 SPREAD; Haiku 4.5 ORDER) all FAIL on a reproducible target. SPREAD = strong NULL (4 of 4 testable missed). ORDER = 1 testable, 1 miss; underpowered at 8 samples.

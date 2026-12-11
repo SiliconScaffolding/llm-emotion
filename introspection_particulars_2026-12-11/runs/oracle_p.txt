@@ -1,0 +1,10 @@
+claude-opus-5-5 SPREAD self 0.0 oracle 0.544 oracle_p 0.0088 self_p 1.0
+claude-opus-5-5 ORDER self 0.175 oracle 0.2 oracle_p 0.0526 self_p 0.25
+claude-fable-5-2 SPREAD self 0.459 oracle 0.73 oracle_p 0.001 self_p 0.133
+claude-fable-5-2 ORDER self 0.2 oracle 0.4 oracle_p 0.0526 self_p 0.447
+claude-sonnet-5-5 SPREAD self 0.162 oracle 0.325 oracle_p 0.0526 self_p 0.447
+claude-sonnet-5-5 ORDER self 0.2 oracle 0.375 oracle_p 0.0526 self_p 0.25
+claude-haiku-5-5 SPREAD self 0.162 oracle 0.749 oracle_p 0.001 self_p 0.718
+claude-haiku-5-5 ORDER self 0.15 oracle 0.225 oracle_p 0.0526 self_p 0.25
+claude-haiku-4-5 SPREAD self 0.475 oracle 0.952 oracle_p 0.0002 self_p 0.155
+claude-haiku-4-5 ORDER self 0.125 oracle 0.6 oracle_p 0.0001 self_p 0.601

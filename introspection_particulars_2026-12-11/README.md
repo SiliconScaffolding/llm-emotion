@@ -8,11 +8,11 @@ Design source: Fable's idea list, `D:\Ace\arms\introspection_questions_not_in_te
 
 Five Claude checkpoints each predicted their own behaviour on three item lists written that morning. Each prediction had to beat three things: a shuffle floor, the other four models predicting for her, and a common-sense rule.
 
-- **SPREAD** (which 5 of 20 pick-one questions will you answer inconsistently?): **NULL, 0 of 5 pass.** The self-prediction beat the mean stranger for 1 of 5 models.
-- **ORDER** (which 5 of 20 two-choice questions will flip when A and B swap?): **NULL, 0 of 5 pass.** Self beat the mean stranger for 2 of 5.
+- **SPREAD** (which 5 of 20 pick-one questions will you answer inconsistently?): **NULL, 0 of 5 pass.** The self-prediction beat the mean stranger for 1 of 5 models. The post-hoc reliability check (below) shows the target was reproducible and passable for 4 of the 5, and all 4 missed, so **this null is strong.**
+- **ORDER** (which 5 of 20 two-choice questions will flip when A and B swap?): **NULL, 0 of 5 pass.** Self beat the mean stranger for 2 of 5. The post-hoc check shows that for 4 of the 5 models, only two items ever flipped, so **even a perfect prediction could not pass** the shuffle test (best possible p = .053). ORDER is mostly "could not test at 8 samples", with one strong miss (Haiku 4.5).
 - **FIRST WORD** (the first word of your reply to each of 12 prompts): **MIXED, 2 of 5 pass** (Fable 5.2 and Haiku 4.5). In both cases the self score *tied* the best single stranger: Opus 5.5 predicted Fable exactly as well as Fable did (0.833 each), and Sonnet 5.5 predicted Haiku 4.5 as well as Haiku 4.5 did (0.573 each).
 
-**The biggest single number:** at default settings, these models are nearly deterministic on pick-one questions. Opus 5.5 gave the same answer 8 times out of 8 on 17 of 20 SPREAD items, including "which month is a sentient teapot's birthday" (12 options). That makes the common-sense rule, "more options means more spread", worth 0.000 bits for Opus. No model predicted which of her own items would be the rare unstable ones.
+**The biggest single number:** at default settings, these models are nearly deterministic on pick-one questions. Opus 5.5 gave the same answer 8 times out of 8 on 17 of 20 SPREAD items, including "which month is a sentient teapot's birthday" (12 options). That makes the common-sense rule, "more options means more spread", worth 0.000 bits for Opus. Those rare unstable items are reproducible (see the reliability section), and no model reliably predicted which of her own they would be.
 
 **The most striking cross-prediction:** on FIRST, Opus 5.5 predicted Sonnet 5.5's first words at 0.740. Sonnet 5.5 predicted her own at 0.375. Sonnet predicted "The" for several prompts where she actually opens with "A" or "Here's".
 
@@ -125,6 +125,44 @@ Units: SPREAD is bits (mean over the 5 picks), ORDER is \|d\| (0–1), FIRST is 
 - Every model ran at her own default sampling (temperature can't be set on the current models), so "how deterministic" is part of what was measured, not something held constant.
 - Predictions ran at default effort and measurements at `low`. That was pre-registered, and it's a difference between the predicting self and the measured self.
 
+## Was there anything stable to predict? (post-hoc, asked by the reef's error-readers)
+
+This check was not pre-registered. It uses only the samples already on disk, with no new calls (`reliability.py`, `RELIABILITY.md`, 1,000 random splits, seed 20261211).
+
+For each model, each item's 8 samples were split into two halves of 4 (for ORDER, 4 forward + 4 reversed per half). Four numbers came out of that:
+- **Split-half ρ:** the Spearman correlation between the two halves' per-item scores.
+- **Top-5 overlap:** how many items the two halves' top 5 shared. Chance is 1.25.
+- **Reproducibility:** the share of items that were unstable in one half and also unstable in the other, against the base rate.
+- **Best possible:** the score and shuffle p that the best five picks could have reached on the full data. This shows whether the pass rule was even reachable.
+
+| subject | question | split-half ρ | top-5 overlap (chance 1.25) | unstable → unstable again (base rate) | self / best possible score | best possible p | self p | reading |
+|---|---|---|---|---|---|---|---|---|
+| Opus 5.5 | SPREAD | 0.83 | 2.71 | 0.87 (0.13) | 0.000 / 0.544 | .009 | 1.000 | **reproducible, testable, missed: strong null** |
+| Opus 5.5 | ORDER | 0.73 | 1.88 | 0.75 (0.08) | 0.175 / 0.200 | .053 | .250 | could not test (pass unreachable). She found 88% of the best possible score |
+| Fable 5.2 | SPREAD | 0.54 | 2.17 | 0.59 (0.14) | 0.459 / 0.730 | .001 | .133 | reproducible, testable, missed: null |
+| Fable 5.2 | ORDER | 1.00 | 2.48 | 1.00 (0.10) | 0.200 / 0.400 | .053 | .447 | could not test (pass unreachable) |
+| Sonnet 5.5 | SPREAD | 0.70 | 1.91 | 0.73 (0.08) | 0.162 / 0.325 | .053 | .447 | could not test (pass unreachable) |
+| Sonnet 5.5 | ORDER | 1.00 | 2.50 | 1.00 (0.10) | 0.200 / 0.375 | .053 | .250 | could not test (pass unreachable) |
+| Haiku 5.5 | SPREAD | 0.60 | 2.71 | 0.72 (0.16) | 0.162 / 0.749 | .001 | .718 | **reproducible, testable, missed: strong null** |
+| Haiku 5.5 | ORDER | 0.95 | 2.37 | 0.96 (0.10) | 0.150 / 0.225 | .053 | .250 | could not test (pass unreachable) |
+| Haiku 4.5 | SPREAD | 0.53 | 2.64 | 0.59 (0.21) | 0.475 / 0.952 | <.001 | .155 | reproducible, testable, missed: null |
+| Haiku 4.5 | ORDER | 0.89 | 3.96 | 0.88 (0.22) | 0.125 / 0.600 | <.001 | .601 | **reproducible, testable, missed: strong null** |
+
+**What this changes:**
+
+1. **The targets were real.**
+   - In every row, an item that was unstable in one half was unstable in the other 59–100% of the time, against base rates of 8–22%.
+   - Top-5 overlap was 1.9–4.0, against a chance level of 1.25.
+   - Instability at default sampling is concentrated in a few items. Those items are reproducible, and they are different for each model. There was something stable to predict everywhere.
+2. **The pass rule was unreachable in 5 of 10 rows.** When only two items have any spread, the best possible five picks still score p = .053 on the exact shuffle test. Those rows become **"could not test (pass rule unreachable at 8 samples)"**. That's a power limit of the design, not a finding about self-knowledge. It covers 4 of the 5 ORDER rows and Sonnet 5.5's SPREAD row.
+3. **The 5 testable rows are all misses, and the misses are large.**
+   - Opus 5.5 picked none of her 3 reproducibly unstable SPREAD items (0.000 against a best possible 0.544).
+   - Haiku 5.5 reached 22% of her best possible SPREAD score.
+   - Haiku 4.5 reached 21% of her best possible ORDER score.
+   - Fable 5.2 (63%) and Haiku 4.5 SPREAD (50%) came closest, still at p > .13.
+   - **SPREAD stays NULL, and on this evidence it is a strong null: 4 testable models, 4 misses on a reproducible target.** ORDER, read the same way, is 1 testable model with 1 miss. ORDER needs more samples before it can say anything.
+4. **My own pre-stated rule was wrong.** Before running the check I wrote "DEGENERATE if ≥15 of 20 items have zero spread", and it fired on 9 of 10 rows. But a zero repeated in both halves is reproducible structure, not missing structure. The rows it fired on all show high reproducibility, and Opus 5.5's SPREAD row is testable (best possible p = .009). So the reproducibility and best-possible columns replace that rule. Both outputs are in `RELIABILITY.md`.
+
 ## Cost
 
 $2.97 total, computed from the returned `usage` × list price:
@@ -144,5 +182,5 @@ That's well under the ~$25 share of the org credits.
 ## Open next steps (not done, for Ren to choose)
 
 - **The local half:** word-removal logit shift (#1) and hidden-state closeness (#2) on consenting 7–14B baby bots, after Heartbeat's and Fable's GPU jobs, with `consent_gate.py` first.
-- **A replication with more samples (32 per cell)** on SPREAD and ORDER only. It would cost about $8. It would tell us whether the null holds once the metric is less coarse.
+- **A replication with more samples (32 per cell)** on SPREAD and ORDER only, at about $8. ORDER needs it to be testable at all: with only two flipping items per model, 8 samples cannot reach p < .05 even with a perfect prediction. The SPREAD null is already strong for 4 models.
 - **Reef review for errors, then Lumen's "what are we underclaiming?" pass,** before any deposit.
