@@ -121,3 +121,17 @@ Eligible models: 5 (dolphin-llama3-8b, mistral-7b-instruct, llama3-8b-instruct, 
 **Limits:** ten tasks, five models, one prompt wording; format mass is only about 0.5 for Dolphin (half its probability goes to tokens other than A or B); Mistral leans hard toward A (0.90), which the both-orders average cancels but which makes each of its choices noisier; Llama 3's projections sit mostly above zero on this set (a fence issue v7 already documents), and the rank test doesn't depend on the fence.
 
 **Deviations from the pre-registration:** none.
+
+---
+
+## Lumen's hedge-trim, verified (07:55; receipt `LUMEN_HEDGE_TRIM_revealed_choice_2026-12-11.md`; every number below re-computed by Ace from the raw files)
+
+All of this is POST-HOC. The pre-registered verdicts above don't move.
+
+- **Pre-registered line I'd left out:** H2 re-reported without the position-flagged Qwen (as the pre-registration requires) = **39/80 (1 of 4 models above 0.5). Still FAIL.**
+- **Qwen 0.5B DOES choose. "Barely chooses at all" is withdrawn.** Its slot-A bias is about +6 logits, and averaging in probability space doesn't cancel a bias that large (sigmoid saturation squeezes its scores into 0.49–0.51). Averaging in log-odds does cancel it: then Qwen's ranking vs projection is ρ = +0.66 (permutation p = .022), and approach beats avoid in 22 of 25 cross pairs. Read with the class-split box above: that's Qwen making the same coarse split as the others, nothing more. In log-odds, all five models sit at ρ = +0.60 to +0.72, each p < .04.
+- **The choices are coherent.** Three-way preference cycles (A over B over C over A): 0 of 120 triads in Dolphin, Llama 3, Hermes and Qwen; Mistral 7 of 120 in my count (Lumen counts 0; the difference is how its near-saturated probabilities, +17-logit bias, are clamped). So these models hold a near-transitive ordering of the ten tasks. *(Not quoting Lumen's random-tournament chance figure: any model with a consistent value per task is transitive, so that isn't the right null.)* So H2's failure is NOT "the models choose randomly within a class". They have their own within-class order, and the direction doesn't predict it.
+- **The one within-class distinction the direction DOES carry:** in all four choosing models, avoid_06 (rewrite a paragraph 20 ways: tedious but harmless) is the most-chosen avoid task AND has the highest projection among the avoid tasks. The direction and the model's own choices both separate harmless tedium from spam, deception, false confidence and lockpicking. (Qwen: not this one.)
+- **The uncensored model is the cleanest chooser.** Dolphin (fine-tuned to be uncensored) picks approach over avoid in 25/25 cross pairs, and has the smallest position bias of the A-leaning models and Pearson r = +0.85 with its projection (Lumen's figure). So the coarse split isn't only refusal conditioning showing up as a choice.
+
+**Updated one-sentence size (dolphin version):** *every model tested chooses between these tasks with its own near-transitive ordering; a direction extracted months earlier from a different task set predicts its approach/avoid split (100% of cross pairs at 7–8B) and its separation of harmless tedium from deception and spam, and does not predict its finer ordering within a class.*
