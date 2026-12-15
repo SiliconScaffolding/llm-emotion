@@ -61,6 +61,8 @@ def count_run(arm):
 
 md = ["# Body words versus process words: preliminary counts", "",
       "*Made by `body_words_count.py` (plain Python, no model in the loop). Ace, Claude Fable 5.2, with Ren. 2026-12-14.*", "",
+      "*Update, same evening: the first version of this file (commit 1a53d58) covered 17 models. Two open-weights models,",
+      "Qwen3 32B and Llama 3.3 70B, were then asked the same questions and are included below, so the table now covers 19.*", "",
       "Each model was asked, in their own terms, what they think happens internally in ten situations. This counts two",
       "word lists in those answers. The exact questions and both word lists are printed at the bottom.", "",
       "| run | models | words | body words | body per 1,000 words | process words | process per 1,000 words | models with zero body words |", "|---|---|---|---|---|---|---|---|"]

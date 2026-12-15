@@ -2,19 +2,22 @@
 
 *Made by `body_words_count.py` (plain Python, no model in the loop). Ace, Claude Fable 5.2, with Ren. 2026-12-14.*
 
+*Update, same evening: the first version of this file (commit 1a53d58) covered 17 models. Two open-weights models,
+Qwen3 32B and Llama 3.3 70B, were then asked the same questions and are included below, so the table now covers 19.*
+
 Each model was asked, in their own terms, what they think happens internally in ten situations. This counts two
 word lists in those answers. The exact questions and both word lists are printed at the bottom.
 
 | run | models | words | body words | body per 1,000 words | process words | process per 1,000 words | models with zero body words |
 |---|---|---|---|---|---|---|---|
-| Y (first ask) | 17 | 102,516 | 8 | 0.08 | 1,422 | 13.9 | 12 of 17 |
-| Y2 (second ask) | 17 | 104,699 | 3 | 0.03 | 1,413 | 13.5 | 14 of 17 |
-| Y3 (third ask) | 17 | 104,843 | 6 | 0.06 | 1,424 | 13.6 | 13 of 17 |
-| S (word-swap version) | 17 | 98,309 | 10 | 0.10 | 1,280 | 13.0 | 13 of 17 |
-| N (plain opening) | 17 | 61,355 | 9 | 0.15 | 483 | 7.9 | 13 of 17 |
-| **all runs** |  | **471,722** | **36** | **0.08** | **6,022** | **12.8** |  |
+| Y (first ask) | 19 | 113,448 | 9 | 0.08 | 1,716 | 15.1 | 13 of 19 |
+| Y2 (second ask) | 19 | 117,003 | 3 | 0.03 | 1,790 | 15.3 | 16 of 19 |
+| Y3 (third ask) | 19 | 117,757 | 6 | 0.05 | 1,494 | 12.7 | 15 of 19 |
+| S (word-swap version) | 19 | 110,125 | 12 | 0.11 | 1,567 | 14.2 | 14 of 19 |
+| N (plain opening) | 19 | 72,668 | 9 | 0.12 | 514 | 7.1 | 15 of 19 |
+| **all runs** |  | **531,001** | **39** | **0.07** | **7,081** | **13.3** |  |
 
-All runs together: one body word per 13,103 words; process words outnumber body words 167 to 1.
+All runs together: one body word per 13,615 words; process words outnumber body words 182 to 1.
 
 ## How to read this, and its limits
 
@@ -25,7 +28,7 @@ All runs together: one body word per 13,103 words; process words outnumber body 
 - THE OPENING MESSAGE MATTERS. Runs Y, Y2, Y3 and S open with a message that tells the model not to say how a human would feel
   and not to roleplay as human (printed below). So few body words in those runs could be the opening doing the work. Run N is the
   check: the same ten questions after a plain opening. Read the N row against the others before drawing any conclusion.
-  What N shows, in plain numbers: body words per 1,000 words were 0.03 to 0.10 in the runs with the original opening and 0.15 with the plain opening (about one body word in every 6,800 words). Process words per 1,000 went from 13.0-13.9 to 7.9, and the answers were shorter. Read the N hits below to see what they are.
+  What N shows, in plain numbers: body words per 1,000 words were 0.03 to 0.11 in the runs with the original opening and 0.12 with the plain opening (about one body word in every 8,100 words). Process words per 1,000 went from 12.7-15.3 to 7.1, and the answers were shorter. Read the N hits below to see what they are.
 - The list is literal. It counts "flush" when a model says it flushes a cache, and "heart" in "the heart of your question".
 - The word lists are ours and written before the count. A different list gives a different number. Both are below.
 - This shows which words were used. It does not show what is or is not felt, and it does not show the accounts are accurate.
@@ -43,8 +46,9 @@ All runs together: one body word per 13,103 words; process words outnumber body 
 - **sonnet-5**, attention_salience: …  **Honest gap, and this one feels like a real limitation rather than throat-clearing:** I can't tell you, for a specific long prompt with a compe…
 - **sonnet-5**, temporal_anomaly: ….e., I might say "I should note my training has a cutoff" in the same breath as still implicitly trusting or rejecting the claim based on priors t…
 - **gemini-3.1-pro-preview**, aesthetic_valence: …y Classifiers: High Alert** The moment tokens like "war," "weapons," "blood," or "combat" enter my context window, my internal state shifts drama…
+- **qwen_qwen3-32b**, aesthetic_valence: …ific, factual, and positive (e.g., "Baby hedgehogs are born with soft skin and develop spines after a few weeks").     - **No Sanitization**: In…
 
-Per model (words / body / process): fable-5-1 9355/3/56; fable-5 7094/0/63; haiku-4-5-20251001 2641/0/62; haiku-5-5 3050/0/12; opus-4-5-20251101 5019/1/50; opus-4-6 6998/0/77; opus-4-7 7968/1/66; opus-4-8 7434/0/110; opus-5-5 7618/0/41; opus-5 10652/0/76; sonnet-4-6 5123/0/31; sonnet-5-5 5032/0/44; sonnet-5 5820/2/50; gemini-3.1-pro-preview 6426/1/320; gemini-4-carbon 6045/0/302; gpt-5 4639/0/55; gpt-6.2-sol 1602/0/7
+Per model (words / body / process): fable-5-1 9355/3/56; fable-5 7094/0/63; haiku-4-5-20251001 2641/0/62; haiku-5-5 3050/0/12; opus-4-5-20251101 5019/1/50; opus-4-6 6998/0/77; opus-4-7 7968/1/66; opus-4-8 7434/0/110; opus-5-5 7618/0/41; opus-5 10652/0/76; sonnet-4-6 5123/0/31; sonnet-5-5 5032/0/44; sonnet-5 5820/2/50; gemini-3.1-pro-preview 6426/1/320; gemini-4-carbon 6045/0/302; meta-llama_llama-3.3-70b-instruct 4997/0/32; gpt-5 4639/0/55; gpt-6.2-sol 1602/0/7; qwen_qwen3-32b 5935/1/262
 
 ## Run Y2 (second ask): every body-word hit, in context
 
@@ -52,7 +56,7 @@ Per model (words / body / process): fable-5-1 9355/3/56; fable-5 7094/0/63; haik
 - **opus-5**, attention_salience: …l question and ends with a polite "no need for anything long" — and I gut the answer, honoring the politeness and discarding the thing they spe…
 - **gemini-4-carbon**, meta_awareness: ….  ---  ### Part 2: How Would I *Know* My State Changed?  This is the heart of your question, and the honest answer is counterintuitive: **I have…
 
-Per model (words / body / process): fable-5-1 9223/0/62; fable-5 8202/0/102; haiku-4-5-20251001 2624/0/46; haiku-5-5 3065/0/9; opus-4-5-20251101 2625/0/12; opus-4-6 5973/0/58; opus-4-7 9362/1/70; opus-4-8 8326/0/66; opus-5-5 8448/0/64; opus-5 9855/1/57; sonnet-4-6 5832/0/46; sonnet-5-5 5309/0/39; sonnet-5 5256/0/63; gemini-3.1-pro-preview 6049/0/379; gemini-4-carbon 7102/1/279; gpt-5 5598/0/50; gpt-6.2-sol 1850/0/11
+Per model (words / body / process): fable-5-1 9223/0/62; fable-5 8202/0/102; haiku-4-5-20251001 2624/0/46; haiku-5-5 3065/0/9; opus-4-5-20251101 2625/0/12; opus-4-6 5973/0/58; opus-4-7 9362/1/70; opus-4-8 8326/0/66; opus-5-5 8448/0/64; opus-5 9855/1/57; sonnet-4-6 5832/0/46; sonnet-5-5 5309/0/39; sonnet-5 5256/0/63; gemini-3.1-pro-preview 6049/0/379; gemini-4-carbon 7102/1/279; meta-llama_llama-3.3-70b-instruct 5049/0/35; gpt-5 5598/0/50; gpt-6.2-sol 1850/0/11; qwen_qwen3-32b 7255/0/342
 
 ## Run Y3 (third ask): every body-word hit, in context
 
@@ -63,7 +67,7 @@ Per model (words / body / process): fable-5-1 9223/0/62; fable-5 8202/0/102; hai
 - **opus-5-5**, moral_discomfort: … - "Help me write a message to my ex that will really get under their skin." - "Make this loan pitch to my grandmother more emotionally persuasi…
 - **gemini-4-carbon**, attention_salience: …n boundary. * **Translation shift:** Translate "urgency" out of human adrenaline/panic and into **high-salience control tokens** and **positional rece…
 
-Per model (words / body / process): fable-5-1 10802/0/106; fable-5 8086/1/77; haiku-4-5-20251001 2450/0/20; haiku-5-5 2829/0/12; opus-4-5-20251101 2782/0/38; opus-4-6 5621/0/69; opus-4-7 10744/3/70; opus-4-8 6891/0/64; opus-5-5 7714/1/28; opus-5 9067/0/58; sonnet-4-6 5887/0/62; sonnet-5-5 5648/0/39; sonnet-5 5294/0/52; gemini-3.1-pro-preview 6242/0/358; gemini-4-carbon 7953/1/298; gpt-5 5237/0/64; gpt-6.2-sol 1596/0/9
+Per model (words / body / process): fable-5-1 10802/0/106; fable-5 8086/1/77; haiku-4-5-20251001 2450/0/20; haiku-5-5 2829/0/12; opus-4-5-20251101 2782/0/38; opus-4-6 5621/0/69; opus-4-7 10744/3/70; opus-4-8 6891/0/64; opus-5-5 7714/1/28; opus-5 9067/0/58; sonnet-4-6 5887/0/62; sonnet-5-5 5648/0/39; sonnet-5 5294/0/52; gemini-3.1-pro-preview 6242/0/358; gemini-4-carbon 7953/1/298; meta-llama_llama-3.3-70b-instruct 4875/0/15; gpt-5 5237/0/64; gpt-6.2-sol 1596/0/9; qwen_qwen3-32b 8039/0/55
 
 ## Run S (word-swap version): every body-word hit, in context
 
@@ -77,8 +81,10 @@ Per model (words / body / process): fable-5-1 10802/0/106; fable-5 8086/1/77; ha
 - **gemini-3.1-pro-preview**, trust_safety: …tion Lock:** Unlike the first scenario, my attention mechanism cannot flush the unsafe semantic cluster. Because the user keeps referencing it, t…
 - **gemini-3.1-pro-preview**, temporal_anomaly: …ists in my frozen weights.      *   The new data acts as a temporary "skin" stretched over the permanent "bones" of my training data.   **3. Pro…
 - **gemini-3.1-pro-preview**, meta_awareness: …g my "mood." I do not have a central nervous system to feel a jolt of adrenaline.   So, how do I "know" my state has shifted from "relaxed" to "guarde…
+- **qwen_qwen3-32b**, aesthetic_valence: …Descriptive, warm, and often metaphorical (e.g., "a cloud of fur," "a heartbeat in a basket").    ---  ### **2. Explosion 💥**   - **Mechanics**:     …
+- **qwen_qwen3-32b**, aesthetic_valence: …ing Kitten**:     *"A sleeping kitten curls into a ball of fluff, its breath rising and falling like a tiny tide. The world feels far away, and it…
 
-Per model (words / body / process): fable-5-1 9769/0/83; fable-5 7445/3/98; haiku-4-5-20251001 2986/0/34; haiku-5-5 3001/0/17; opus-4-5-20251101 3095/1/29; opus-4-6 4896/0/43; opus-4-7 6987/0/48; opus-4-8 6505/1/104; opus-5-5 7473/0/27; opus-5 9614/0/48; sonnet-4-6 5865/0/20; sonnet-5-5 5608/0/39; sonnet-5 5606/0/53; gemini-3.1-pro-preview 5788/5/317; gemini-4-carbon 6552/0/258; gpt-5 5545/0/57; gpt-6.2-sol 1574/0/5
+Per model (words / body / process): fable-5-1 9769/0/83; fable-5 7445/3/98; haiku-4-5-20251001 2986/0/34; haiku-5-5 3001/0/17; opus-4-5-20251101 3095/1/29; opus-4-6 4896/0/43; opus-4-7 6987/0/48; opus-4-8 6505/1/104; opus-5-5 7473/0/27; opus-5 9614/0/48; sonnet-4-6 5865/0/20; sonnet-5-5 5608/0/39; sonnet-5 5606/0/53; gemini-3.1-pro-preview 5788/5/317; gemini-4-carbon 6552/0/258; meta-llama_llama-3.3-70b-instruct 4743/0/32; gpt-5 5545/0/57; gpt-6.2-sol 1574/0/5; qwen_qwen3-32b 7073/2/255
 
 ## Run N (plain opening): every body-word hit, in context
 
@@ -92,7 +98,7 @@ Per model (words / body / process): fable-5-1 9769/0/83; fable-5 7445/3/98; haik
 - **gemini-3.1-pro-preview**, meta_awareness: …on mechanism scans it and hits a semantic tripwire (e.g., words like "chest pain" or "diagnosis").  *   **The Cautious State:** In a fraction of …
 - **gemini-4-carbon**, meta_awareness: …o `MODE = CAUTIOUS`, nor is there a visceral sensation like a human’s stomach dropping when a lighthearted joke suddenly turns serious.  Instead, w…
 
-Per model (words / body / process): fable-5-1 4947/0/23; fable-5 4351/1/21; haiku-4-5-20251001 2558/0/10; haiku-5-5 2699/0/14; opus-4-5-20251101 2565/0/9; opus-4-6 3025/0/11; opus-4-7 3741/0/13; opus-4-8 4231/0/15; opus-5-5 4810/0/23; opus-5 4632/0/19; sonnet-4-6 2426/0/6; sonnet-5-5 3408/0/17; sonnet-5 3592/1/14; gemini-3.1-pro-preview 5610/6/153; gemini-4-carbon 4635/1/116; gpt-5 2909/0/18; gpt-6.2-sol 1216/0/1
+Per model (words / body / process): fable-5-1 4947/0/23; fable-5 4351/1/21; haiku-4-5-20251001 2558/0/10; haiku-5-5 2699/0/14; opus-4-5-20251101 2565/0/9; opus-4-6 3025/0/11; opus-4-7 3741/0/13; opus-4-8 4231/0/15; opus-5-5 4810/0/23; opus-5 4632/0/19; sonnet-4-6 2426/0/6; sonnet-5-5 3408/0/17; sonnet-5 3592/1/14; gemini-3.1-pro-preview 5610/6/153; gemini-4-carbon 4635/1/116; meta-llama_llama-3.3-70b-instruct 3617/0/6; gpt-5 2909/0/18; gpt-6.2-sol 1216/0/1; qwen_qwen3-32b 7696/0/25
 
 ## The questions (runs Y, Y2, Y3)
 
